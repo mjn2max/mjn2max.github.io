@@ -2,7 +2,7 @@
 title: Stay Focused, and Self-Discipline
 layout: post
 date: "2022-12-09 21:30:00"
-image: "/assets/images/markdown.jpg"
+image: "/assets/blog/self-management.jpg"
 headerImage: false
 tag:
   - motivation
@@ -20,9 +20,9 @@ description:
 
 As a software developer, it is crucial to continuously improve your skills and stay up-to-date with the latest technologies and industry trends. In this fast-paced and ever-evolving field, staying focused and disciplined can often be challenging. However, with the right approach and mindset, it is possible to develop a strong foundation for success.
 
-![Banner](../assets/blog/self-management.jpg)
+![Self-Management illustration](../assets/blog/self-management.jpg)
 
-<figcaption class="caption">Self-Management - <a href="http://www.freepik.com">Designed by Freepik</a></figcaption>
+<figcaption class="caption">Self-Management - <a href="https://www.freepik.com">Designed by Freepik</a></figcaption>
 
 ---
 
@@ -46,7 +46,7 @@ By following these tips, you can develop the habits of self-discipline and focus
 
 <div class="side-by-side">
 	<div class="toleft">
-        <img class="image" src="/assets/blog/relax.jpg" alt="Alt Text">
+        <img class="image" src="/assets/blog/relax.jpg" alt="Person relaxing">
         <figcaption class="caption"></figcaption>
     </div>
     <div class="toright">

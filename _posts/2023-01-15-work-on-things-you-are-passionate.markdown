@@ -1,8 +1,8 @@
 ---
-title: Work On Things You Are Passionate
+title: Work On Things You Are Passionate About
 layout: post
 date: "2023-01-15 22:30:00"
-image: "/assets/images/markdown.jpg"
+image: "/assets/blog/friendly-workspace.jpg"
 headerImage: false
 tag:
   - motivation
@@ -10,7 +10,7 @@ tag:
   - programming
 category: blog
 author: mjn2max
-description: Work on Things we Really Love
+description: Work on Things We Really Love
 ---
 
 ### Foreword
@@ -19,9 +19,9 @@ In software development, one of the keys to success is to work on things we love
 
 Working on things we love also helps us to avoid burnout. When we are engaged and excited about a project, it is less likely to feel like work and more likely to be a source of energy and motivation. This, in turn, leads to better work-life balance and a more fulfilling career.
 
-![Banner](../assets/blog/friendly-workspace.jpg)
+![Friendly Workspace illustration](../assets/blog/friendly-workspace.jpg)
 
-<figcaption class="caption">Friendly Workspace - <a href="http://www.freepik.com">Designed by Freepik</a></figcaption>
+<figcaption class="caption">Friendly Workspace - <a href="https://www.freepik.com">Designed by Freepik</a></figcaption>
 
 ---
 

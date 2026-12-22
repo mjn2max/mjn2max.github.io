@@ -1,14 +1,20 @@
 ---
 layout: page
 title: Projects
+description: iPhone and Android apps made by Huy D.
 ---
 <section class="list">
     {% for post in site.posts %}
         {% if post.projects %}
             <div class="item {% if post.star %}star{% endif %}">
                 <a class="url" href="{% if post.externalLink %}{{ post.externalLink }}{% else %}{{ site.url }}{{ post.url }}{% endif %}">
-                    <aside><time datetime="{{ post.date | date:"%d-%m-%Y" }}">{{ post.date | date: "%b %d %Y" }}</time></aside>
-                    <h3 class="title">{{ post.title }}</h3>
+                    {% if post.icon %}
+                        <img class="app-icon" src="{{ site.url }}{{ post.icon }}" alt="" width="56" height="56" loading="lazy">
+                    {% endif %}
+                    <div class="details">
+                        <h3 class="title">{{ post.title }}</h3>
+                        <p class="tagline">{{ post.description }}</p>
+                    </div>
                 </a>
             </div>
         {% endif %}

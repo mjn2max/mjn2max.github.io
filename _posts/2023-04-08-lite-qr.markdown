@@ -1,6 +1,8 @@
 ---
 title: Lite QR
 layout: post
+icon: /assets/projects/lite-qr/Icon-Dark-1024x1024.png
+image: /assets/projects/lite-qr/Icon-Dark-1024x1024.png
 date: '2023-04-08 22:15:00'
 tag:
 - ios
@@ -15,7 +17,7 @@ author: mjn2max
 externalLink: false
 ---
 
-![Icon](../assets/projects/lite-qr/Icon-Dark-1024x1024.png)
+![Lite QR app icon](../assets/projects/lite-qr/Icon-Dark-1024x1024.png){: .app-icon}
 
 ---
 
@@ -26,10 +28,10 @@ Lite QR is the fast, simple, and lightweight app for all your QR code needs. Whe
 ---
 
 | -------- | -------- |
-| ![Screenshot 1](../assets/projects/lite-qr/1.png) | ![Screenshot 2](../assets/projects/lite-qr/2.png) |
+| ![Lite QR screenshot 1](../assets/projects/lite-qr/1.webp){: loading="lazy"} | ![Lite QR screenshot 2](../assets/projects/lite-qr/2.webp){: loading="lazy"} |
 
 | -------- | -------- | -------- |
-| ![Screenshot 3](../assets/projects/lite-qr/3.png) | ![Screenshot 4](../assets/projects/lite-qr/4.png) |
+| ![Lite QR screenshot 3](../assets/projects/lite-qr/3.webp){: loading="lazy"} | ![Lite QR screenshot 4](../assets/projects/lite-qr/4.webp){: loading="lazy"} |
 
 ---
 
@@ -53,6 +55,12 @@ Lite QR is the fast, simple, and lightweight app for all your QR code needs. Whe
 
 - App Store: [https://apps.apple.com/app/id6738300000](https://apps.apple.com/app/id6738300000)
 - Google Play: Coming soon...
+
+---
+
+**Privacy**
+
+Read the [Lite QR Privacy Policy](/lite-qr/privacy/).
 
 ---
 

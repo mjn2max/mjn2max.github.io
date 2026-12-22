@@ -6,9 +6,12 @@ group :jekyll_plugins do
     gem 'jekyll-gist'
     gem 'jekyll-feed'
     gem 'jemoji'
-    gem "jekyll-paginate-v2", "~> 2.0"
+    gem 'jekyll-sitemap'
     gem 'jekyll-admin'
     gem "html-proofer"
 end
 
 gem "webrick", "~> 1.7"
+
+# json 3 breaks the GitHub API client used by github-pages
+gem "json", "~> 2.0"

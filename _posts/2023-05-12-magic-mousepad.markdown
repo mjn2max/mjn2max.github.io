@@ -1,6 +1,8 @@
 ---
 title: Magic Mousepad
 layout: post
+icon: /assets/projects/magic-mousepad/Icon-Dark-1024x1024.png
+image: /assets/projects/magic-mousepad/Icon-Dark-1024x1024.png
 date: 2023-05-12 02:45
 tag:
 - ios
@@ -15,7 +17,7 @@ author: mjn2max
 externalLink: false
 ---
 
-![Icon](../assets/projects/magic-mousepad/Icon-Dark-1024x1024.png)
+![Magic Mousepad app icon](../assets/projects/magic-mousepad/Icon-Dark-1024x1024.png){: .app-icon}
 
 ---
 
@@ -26,10 +28,10 @@ Turn your smartphone into a powerful tool with Magic Mousepad! Whether you’re 
 ---
 
 | -------- | -------- |
-| ![Screenshot 1](../assets/projects/magic-mousepad/1.png) | ![Screenshot 2](../assets/projects/magic-mousepad/2.png) |
+| ![Magic Mousepad screenshot 1](../assets/projects/magic-mousepad/1.webp){: loading="lazy"} | ![Magic Mousepad screenshot 2](../assets/projects/magic-mousepad/2.webp){: loading="lazy"} |
 
 | -------- | -------- | -------- |
-| ![Screenshot 3](../assets/projects/magic-mousepad/3.png) | ![Screenshot 4](../assets/projects/magic-mousepad/4.png) |
+| ![Magic Mousepad screenshot 3](../assets/projects/magic-mousepad/3.webp){: loading="lazy"} | ![Magic Mousepad screenshot 4](../assets/projects/magic-mousepad/4.webp){: loading="lazy"} |
 
 ---
 

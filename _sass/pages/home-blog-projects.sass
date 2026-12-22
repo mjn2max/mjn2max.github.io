@@ -72,3 +72,32 @@
         position: relative
         top: -4px
         margin-right: 10px
+
+.projects > .list > .item > .url
+    display: flex
+    align-items: center
+
+    > .app-icon
+        flex: none
+        width: 56px
+        height: 56px
+        margin-right: 16px
+        border-radius: 22%
+        background: #fff
+
+    > .details
+        flex: 1
+
+        > .title
+            margin: 0
+            font-weight: 500
+            transition: all ease-in-out .2s
+
+        > .tagline
+            margin: 2px 0 0
+            font-size: 1.4rem
+            line-height: 1.4
+            color: $gama
+
+    &:hover > .details > .title
+        color: $delta

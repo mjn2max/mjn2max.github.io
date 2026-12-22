@@ -1,6 +1,8 @@
 ---
 title: Random Now
 layout: post
+icon: /assets/projects/random-now/Icon-Light-1024x1024.png
+image: /assets/projects/random-now/Icon-Light-1024x1024.png
 date: '2023-07-14 18:18:00'
 tag:
 - ios
@@ -15,7 +17,7 @@ author: mjn2max
 externalLink: false
 ---
 
-![Icon](../assets/projects/random-now/Icon-Light-1024x1024.png)
+![Random Now app icon](../assets/projects/random-now/Icon-Light-1024x1024.png){: .app-icon}
 
 ---
 
@@ -26,10 +28,10 @@ Random Now is your ultimate tool for generating random numbers, strings, colors,
 ---
 
 | -------- | -------- |
-| ![Screenshot 1](../assets/projects/random-now/1.png) | ![Screenshot 2](../assets/projects/random-now/2.png) |
+| ![Random Now screenshot 1](../assets/projects/random-now/1.webp){: loading="lazy"} | ![Random Now screenshot 2](../assets/projects/random-now/2.webp){: loading="lazy"} |
 
 | -------- | -------- | -------- |
-| ![Screenshot 3](../assets/projects/random-now/3.png) | ![Screenshot 4](../assets/projects/random-now/4.png) |
+| ![Random Now screenshot 3](../assets/projects/random-now/3.webp){: loading="lazy"} | ![Random Now screenshot 4](../assets/projects/random-now/4.webp){: loading="lazy"} |
 
 ---
 

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Lite QR Privacy Policy
+description: What the Lite QR app does with your information.
 permalink: /lite-qr/privacy/
 ---
 

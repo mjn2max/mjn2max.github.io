@@ -1,6 +1,8 @@
 ---
 title: Tally Counter Click
 layout: post
+icon: /assets/projects/tally-counter-click/Icon-Dark-1024x1024.png
+image: /assets/projects/tally-counter-click/Icon-Dark-1024x1024.png
 date: '2023-03-03 22:10:00'
 tag:
 - ios
@@ -15,7 +17,7 @@ author: mjn2max
 externalLink: false
 ---
 
-![Icon](../assets/projects/tally-counter-click/Icon-Dark-1024x1024.png)
+![Tally Counter Click app icon](../assets/projects/tally-counter-click/Icon-Dark-1024x1024.png){: .app-icon}
 
 ---
 
@@ -26,10 +28,10 @@ Say hello to Tally Counter Click – your perfect counting companion, and goodby
 ---
 
 | -------- | -------- |
-| ![Screenshot 1](../assets/projects/tally-counter-click/1.png) | ![Screenshot 2](../assets/projects/tally-counter-click/2.png) |
+| ![Tally Counter Click screenshot 1](../assets/projects/tally-counter-click/1.webp){: loading="lazy"} | ![Tally Counter Click screenshot 2](../assets/projects/tally-counter-click/2.webp){: loading="lazy"} |
 
 | -------- | -------- | -------- |
-| ![Screenshot 3](../assets/projects/tally-counter-click/3.png) | ![Screenshot 4](../assets/projects/tally-counter-click/4.png) |
+| ![Tally Counter Click screenshot 3](../assets/projects/tally-counter-click/3.webp){: loading="lazy"} | ![Tally Counter Click screenshot 4](../assets/projects/tally-counter-click/4.webp){: loading="lazy"} |
 
 ---
 

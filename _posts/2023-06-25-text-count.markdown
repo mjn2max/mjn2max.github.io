@@ -1,6 +1,8 @@
 ---
 title: Text Count
 layout: post
+icon: /assets/projects/text-count/Icon-Dark-1024x1024.png
+image: /assets/projects/text-count/Icon-Dark-1024x1024.png
 date: '2023-06-25 18:18:00'
 tag:
 - ios
@@ -15,7 +17,7 @@ author: mjn2max
 externalLink: false
 ---
 
-![Icon](../assets/projects/text-count/Icon-Dark-1024x1024.png)
+![Text Count app icon](../assets/projects/text-count/Icon-Dark-1024x1024.png){: .app-icon}
 
 ---
 
@@ -26,10 +28,10 @@ Text Count is the ultimate tool for writers, students, and professionals who nee
 ---
 
 | -------- | -------- |
-| ![Screenshot 1](../assets/projects/text-count/1.png) | ![Screenshot 2](../assets/projects/text-count/2.png) |
+| ![Text Count screenshot 1](../assets/projects/text-count/1.webp){: loading="lazy"} | ![Text Count screenshot 2](../assets/projects/text-count/2.webp){: loading="lazy"} |
 
 | -------- | -------- | -------- |
-| ![Screenshot 3](../assets/projects/text-count/3.png) | ![Screenshot 4](../assets/projects/text-count/4.png) |
+| ![Text Count screenshot 3](../assets/projects/text-count/3.webp){: loading="lazy"} | ![Text Count screenshot 4](../assets/projects/text-count/4.webp){: loading="lazy"} |
 
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: Fandom Đóm
 layout: post
+icon: /assets/projects/fandom-dom/Icon-Dark-1024x1024.png
+image: /assets/projects/fandom-dom/Icon-Dark-1024x1024.png
 date: 2025-06-03 22:00
 tag:
   - ios
@@ -15,7 +17,7 @@ author: mjn2max
 externalLink: false
 ---
 
-![Icon](../assets/projects/fandom-dom/Icon-Dark-1024x1024.png)
+![Fandom Đóm app icon](../assets/projects/fandom-dom/Icon-Dark-1024x1024.png){: .app-icon}
 
 ---
 
@@ -26,10 +28,10 @@ Turn your phone into a glowing firefly for your favorite fandom! Whether you’r
 ---
 
 | -------- | -------- |
-| ![Screenshot 1](../assets/projects/fandom-dom/1.png) | ![Screenshot 2](../assets/projects/fandom-dom/2.png) |
+| ![Fandom Đóm screenshot 1](../assets/projects/fandom-dom/1.webp){: loading="lazy"} | ![Fandom Đóm screenshot 2](../assets/projects/fandom-dom/2.webp){: loading="lazy"} |
 
 | -------- | -------- | -------- |
-| ![Screenshot 3](../assets/projects/fandom-dom/3.png) | ![Screenshot 4](../assets/projects/fandom-dom/4.png) |
+| ![Fandom Đóm screenshot 3](../assets/projects/fandom-dom/3.webp){: loading="lazy"} | ![Fandom Đóm screenshot 4](../assets/projects/fandom-dom/4.webp){: loading="lazy"} |
 
 ---
 
@@ -50,7 +52,7 @@ Turn your phone into a glowing firefly for your favorite fandom! Whether you’r
 
 **Downloads**
 
-- App Store: [https://apps.apple.com/app/id6746705109](https://apps.apple.com/app/id6746705109)
+- App Store: Coming soon...
 - Google Play: Coming soon...
 
 ---
