@@ -7,7 +7,7 @@ permalink: /lite-qr/privacy/
 
 # Lite QR Privacy Policy
 
-Effective date: October 3, 2026
+Effective date: December 22, 2026
 
 Lite QR is a QR code and barcode scanner and generator for iPhone, iPad, and Android, made by Ho Minh Huy Duong. This policy explains what the app does with your information. The short version: Lite QR doesn't collect, store on a server, sell, or share any of your data. The app has no accounts, no ads, no analytics, and no tracking, and it never connects to the internet.
 
@@ -38,4 +38,4 @@ If this policy changes, the new version will be posted at this address with a ne
 
 ## Contact
 
-Questions about privacy: appstore@mjn2max.com
+Questions about privacy: appstore@codepassion.dev

@@ -60,4 +60,4 @@ Turn your phone into a glowing firefly for your favorite fandom! Whether you’r
 **Support & Assistance**
 
 Need help? Have questions or feedback?\
-We’re here for you! Contact us at: [appstore@mjn2max.com](mailto:appstore@mjn2max.com)
+We’re here for you! Contact us at: [appstore@codepassion.dev](mailto:appstore@codepassion.dev)

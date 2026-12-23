@@ -57,4 +57,4 @@ Whether you’re solving basic math problems, calculating tips, or tackling comp
 **Support & Assistance**
 
 Need help? Have questions or feedback?\
-We’re here for you! Contact us at: [appstore@mjn2max.com](mailto:appstore@mjn2max.com)
+We’re here for you! Contact us at: [appstore@codepassion.dev](mailto:appstore@codepassion.dev)

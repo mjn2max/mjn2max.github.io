@@ -63,4 +63,4 @@ Random Now is your ultimate tool for generating random numbers, strings, colors,
 **Support & Assistance**
 
 Need help? Have questions or feedback?\
-We’re here for you! Contact us at: [appstore@mjn2max.com](mailto:appstore@mjn2max.com)
+We’re here for you! Contact us at: [appstore@codepassion.dev](mailto:appstore@codepassion.dev)

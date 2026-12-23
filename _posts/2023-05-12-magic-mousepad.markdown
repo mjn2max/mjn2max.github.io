@@ -60,4 +60,4 @@ Turn your smartphone into a powerful tool with Magic Mousepad! Whether you’re 
 **Support & Assistance**
 
 Need help? Have questions or feedback?\
-We’re here for you! Contact us at: [appstore@mjn2max.com](mailto:appstore@mjn2max.com)
+We’re here for you! Contact us at: [appstore@codepassion.dev](mailto:appstore@codepassion.dev)
