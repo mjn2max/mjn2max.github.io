@@ -6,13 +6,15 @@ layout: page
 
 ![Profile Image]({% if site.external-image %}{{ site.picture }}{% else %}{{ site.url }}/{{ site.picture }}{% endif %})
 
-<p>Hello Friends,</p>
+<p>Hello friends,</p>
 
-<p>I'm an Apple user and iOS Developer with 7+ years of experience in mobile application development and software engineering. I love learning new technologies and revisiting fundamental concepts. When not programming, I enjoy listening to music and traveling.</p>
+<p>I'm Huy, an iOS developer with 8+ years of experience in mobile app development and software engineering. I work mainly with Swift, SwiftUI and UIKit, and I also build for Android.</p>
 
-<p>I’m currently maintaining <a href="https://codepassion.dev/">codepassion.dev</a>, which helps keep software engineering knowledge simple and organized. If you like what I’m doing, or found something nice on my website, you can buy me a coffee <a href="https://buymeacoffee.com/mjn2max/">here</a> to support my work.</p>
+<p>I make small, focused apps that do one job well, like scanning a QR code, counting words or keeping a tally. You can find them on the <a href="/projects/">Projects</a> page.</p>
 
-<p>All the best!</p>
+<p>I also run <a href="https://codepassion.dev/">codepassion.dev</a>, where I keep software engineering knowledge simple and organized. I love learning new technologies and revisiting the fundamentals.</p>
+
+<p>When I'm not programming, I enjoy listening to music and traveling.</p>
 
 <h2>Skills</h2>
 
@@ -20,7 +22,7 @@ layout: page
 	<li>Languages: Swift, Objective-C, Kotlin, Java, Python.</li>
 	<li>Frameworks: SwiftUI, UIKit, Combine, Dispatch, XCTest, Selenium.</li>
 	<li>Software: Xcode, Android Studio, IntelliJ, Visual Studio Code, Figma.</li>
-	<li>Tools: Terminal, Git, GitHub, Bitbucket, SourceTree, JIRA.</li>
+	<li>Tools: Terminal, Git, GitHub, Bitbucket, Sourcetree, Jira.</li>
 	<li>Databases: SwiftData, Core Data, SQLite, Firebase, Realm, MongoDB.</li>
 	<li>Design Patterns: MVVM, MVC, VIPER, Singleton, Delegation, Observation.</li>
 	<li>Quality Control: TDD, BDD, Unit Testing, UI Testing, Automated Testing.</li>
