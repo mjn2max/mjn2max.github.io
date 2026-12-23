@@ -60,6 +60,12 @@ Random Now is your ultimate tool for generating random numbers, strings, colors,
 
 ---
 
+**Privacy**
+
+Read the [Random Now Privacy Policy](/random-now/privacy/).
+
+---
+
 **Support & Assistance**
 
 Need help? Have questions or feedback?\
