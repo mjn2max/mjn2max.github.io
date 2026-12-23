@@ -1,0 +1,66 @@
+---
+title: Clock
+layout: post
+icon: /assets/projects/clock/Icon-512x512.png
+image: /assets/projects/clock/Icon-512x512.png
+date: '2026-12-22 22:00:00'
+tag:
+- ios
+- macos
+- product
+- app store
+projects: true
+hidden: true
+description: Alarms, timers and world meetings in plain words
+category: project
+author: mjn2max
+externalLink: false
+---
+
+![Clock app icon](../assets/projects/clock/Icon-512x512.png){: .app-icon}
+
+---
+
+**Type it, and it's done.**
+
+Clock understands plain words. Type "pasta 9 min" to start a timer, "wake 6:45 weekdays" to set an alarm, or "3pm tokyo tue" to see what time that is for you. It's made for iPhone, iPad and Mac.
+
+---
+
+| -------- | -------- |
+| ![Clock alarms on iPhone](../assets/projects/clock/1.webp){: loading="lazy"} | ![Clock timers on iPhone](../assets/projects/clock/2.webp){: loading="lazy"} |
+
+| -------- | -------- |
+| ![People and their local times in Clock](../assets/projects/clock/3.webp){: loading="lazy"} | ![Typing an alarm in Clock](../assets/projects/clock/4.webp){: loading="lazy"} |
+
+![Clock in the Mac menu bar](../assets/projects/clock/mac.webp){: loading="lazy"}
+
+---
+
+**What It Does**
+
+- Timers: Run several at once, chain focus and break times, and save the ones you use most.
+- Alarms: Set them once or on chosen days, and skip one morning without turning the alarm off. On iPhone and iPad they ring even in silent mode.
+- People: See each person's local time, whether they're working, and the best time for everyone to meet.
+- Travel: Alarms follow the local time where you are, and your home time stays in view.
+- Mac: Clock lives in the menu bar. Alarms and timers there are notifications, so they ring while your Mac is awake.
+- Private: No account, ads or tracking. Sync uses your own iCloud, and you can turn it off.
+
+---
+
+**Downloads**
+
+- App Store: Coming soon...
+
+---
+
+**Privacy**
+
+Read the [Clock Privacy Policy](/clock/privacy/).
+
+---
+
+**Support & Assistance**
+
+See [Clock Support](/clock/support/) for help with alarms, sync and what you can type.\
+Have questions or feedback? Contact us at: [appstore@codepassion.dev](mailto:appstore@codepassion.dev)
