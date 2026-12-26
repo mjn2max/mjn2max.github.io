@@ -2,7 +2,7 @@
     {{ site.title }} © {{ site.time | date: '%Y' }}
 
     <a class="link" href="{{ site.url }}/feed.xml" target="_blank" rel="noopener" aria-label="Atom feed">
-        <i class="fa-solid fa-rss"></i>
+        {% include icon.html name="rss" %}
     </a>
 
     <p class="extra">

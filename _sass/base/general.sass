@@ -54,9 +54,11 @@ ol
 		color: $alpha
 
 img,
-pre,
-iframe
+pre
 	max-width: 100%
+
+img
+	height: auto
 
 img,
 pre
@@ -88,10 +90,6 @@ hr
 	background: $epsilon
 	width: 100%
 
-figure.highlight
-	width: 100%
-	margin: 0
-
 code
 	padding: 2px 3px
 	font-family: $fontMonospace
@@ -122,10 +120,10 @@ pre
 	border: 1px solid $epsilon
 	border-radius: 2px
 
-.wrapper-normal,
-.wrapper-large
+.wrapper
 	height: 100%
 	width: 96%
+	max-width: 560px
 	margin: 0 auto
 
 	@media #{$mobile}
@@ -133,9 +131,3 @@ pre
 
 	@media #{$tablet}
 		width: 88%
-
-.wrapper-normal
-	max-width: 560px
-
-.wrapper-large
-	max-width: 810px

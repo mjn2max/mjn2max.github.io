@@ -1,108 +1,31 @@
-# main text of home
 title: Huy D.
-bio: Developer
-
-# twitter summary info
+tagline: iOS Developer
+bio: Developer # shown under the name on Home
 description: Huy D. is an iOS developer. Apps for iPhone and Android, plus notes on iOS development and working well as a developer.
-
-# if it's an external image, update below for true
-# better with square images
-external-image: false
-picture: assets/images/profile.jpg
-
-# your site color theme, true for dark theme,
-# false to light theme, auto to switch with system.
-dark-theme: auto
-
-# If you want to include your resume, set to true
-# and specify source (external or local).
-resume: false
-resume-external: false
-resume-url: https://google.com/?q=mjn2max
+picture: /assets/images/profile.webp
 
 url: https://mjn2max.github.io
-repository: mjn2max/mjn2max.github.io
 baseurl: ""
-# your url: https://USERNAME.github.io
-
+repository: mjn2max/mjn2max.github.io
 permalink: /:title/
 
-# To enable google analytics, supply your token below
+github_username: mjn2max
 analytics-google: "G-4K1PK90RC1"
 
-# if you don't want comments in your posts, leave categories empty
-disqus:
-  shortname: mjn2max # enter this from your disqus account
-  categories: [blog, project] # only show disqus for posts that have these categories
+# Post authors live in _data/authors.yml
 
-# if you don't have any of social below, comment the line
-#facebook: mjn2max
-#twitter: mjn2max
-# instagram: mjn2max
-#linkedin: mjn2max
-github: mjn2max
-#youtube: mjn2max
-# appstore:
-# playstore:
-#buymeacoffee: mjn2max
-#email: mjn2max@gmail.com
-# website1: codepassion.dev
-
-authors:
-  mjn2max:
-    name: Huy D.
-    bio: Developer
-    external-image: false
-    picture: assets/images/profile.jpg
-    twitter: mjn2max
-
-# do you want a larger site? change the option below
-# options: [normal, large] | default: normal
-# normal = 560px / large = 810px
-width: normal
-
-# if you don't need projects, comment the *projects* configs below
-projects: true
-
-# if you don't need "about" or "blog", comment them out below
-about: true
-blog: true
-
-# do you want to show the "read time" of the posts?
-read-time: true
-
-# do you want to show the "tags" inside the posts?
-show-tags: true
-
-# related posts inside a post?
-related: true
-
-# Display links for next and previous posts for the specified categories
-post-advance-links: [blog]
-
-# show author block at the end of a post ?
-show-author: true
-
-# do you want some animations?
-animation: true
-
-# add default values to specific pages or layouts
 defaults:
   - scope:
-      path: "" # an empty string here means all files in the project
-      layout: "post"
+      path: ""
+      type: posts
     values:
-      # setting all post to not hidden by default,
-      # can be overridden in the front matter for a specific post
+      # hidden posts are left out of the Blog list and its previous/next links
       hidden: false
 
 plugins:
   - jekyll-seo-tag
-  - jekyll-gist
   - jekyll-feed
-  - jemoji
   - jekyll-sitemap
-  - jekyll-admin
 
 compress_html:
   ignore:
@@ -110,4 +33,4 @@ compress_html:
       - development
       - stage
 
-exclude: ["README.md", "Rakefile", "Gemfile", "Gemfile.lock", "FAQ.md", "vendor"]
+exclude: ["README.md", "Rakefile", "Gemfile", "Gemfile.lock", "vendor"]

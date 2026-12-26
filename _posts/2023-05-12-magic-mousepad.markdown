@@ -1,7 +1,7 @@
 ---
 title: Magic Mousepad
 layout: post
-icon: /assets/projects/magic-mousepad/Icon-Dark-1024x1024.png
+icon: /assets/projects/magic-mousepad/icon.webp
 image: /assets/projects/magic-mousepad/Icon-Dark-1024x1024.png
 date: 2023-05-12 02:45
 tag:
@@ -14,10 +14,9 @@ hidden: true
 description: Set It. Vibrate. Automate
 category: project
 author: mjn2max
-externalLink: false
 ---
 
-![Magic Mousepad app icon](../assets/projects/magic-mousepad/Icon-Dark-1024x1024.png){: .app-icon}
+![Magic Mousepad app icon](/assets/projects/magic-mousepad/icon.webp){: .app-icon width="160" height="160"}
 
 ---
 
@@ -28,10 +27,10 @@ Turn your smartphone into a powerful tool with Magic Mousepad! Whether you’re 
 ---
 
 | -------- | -------- |
-| ![Magic Mousepad screenshot 1](../assets/projects/magic-mousepad/1.webp){: loading="lazy"} | ![Magic Mousepad screenshot 2](../assets/projects/magic-mousepad/2.webp){: loading="lazy"} |
+| ![Magic Mousepad screenshot 1](/assets/projects/magic-mousepad/1.webp){: loading="lazy" width="828" height="1792"} | ![Magic Mousepad screenshot 2](/assets/projects/magic-mousepad/2.webp){: loading="lazy" width="828" height="1792"} |
 
 | -------- | -------- | -------- |
-| ![Magic Mousepad screenshot 3](../assets/projects/magic-mousepad/3.webp){: loading="lazy"} | ![Magic Mousepad screenshot 4](../assets/projects/magic-mousepad/4.webp){: loading="lazy"} |
+| ![Magic Mousepad screenshot 3](/assets/projects/magic-mousepad/3.webp){: loading="lazy" width="828" height="1792"} | ![Magic Mousepad screenshot 4](/assets/projects/magic-mousepad/4.webp){: loading="lazy" width="828" height="1792"} |
 
 ---
 

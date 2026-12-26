@@ -3,7 +3,6 @@ title: Efficiency Work, and Time Management
 layout: post
 date: "2023-02-12 08:30:00"
 image: "/assets/blog/time-management.jpg"
-headerImage: false
 tag:
   - motivation
   - development
@@ -17,7 +16,7 @@ description: Efficiency Work and Time Management make yourself a better version.
 
 Efficiency and time management are key components of software development. With an ever-increasing workload and tight deadlines, it's important for developers to work in a way that maximizes their productivity and minimizes wasted time.
 
-![Time Management illustration](../assets/blog/time-management.jpg)
+![Time Management illustration](/assets/blog/time-management.webp){: width="1120" height="1120"}
 
 <figcaption class="caption">Time Management - <a href="https://www.freepik.com">Designed by Freepik</a></figcaption>
 

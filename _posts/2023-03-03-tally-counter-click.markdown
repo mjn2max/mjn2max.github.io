@@ -1,7 +1,7 @@
 ---
 title: Tally Counter Click
 layout: post
-icon: /assets/projects/tally-counter-click/Icon-Dark-1024x1024.png
+icon: /assets/projects/tally-counter-click/icon.webp
 image: /assets/projects/tally-counter-click/Icon-Dark-1024x1024.png
 date: '2023-03-03 22:10:00'
 tag:
@@ -14,10 +14,9 @@ hidden: true
 description: Keeping track of numbers and counting
 category: project
 author: mjn2max
-externalLink: false
 ---
 
-![Tally Counter Click app icon](../assets/projects/tally-counter-click/Icon-Dark-1024x1024.png){: .app-icon}
+![Tally Counter Click app icon](/assets/projects/tally-counter-click/icon.webp){: .app-icon width="160" height="160"}
 
 ---
 
@@ -28,10 +27,10 @@ Say hello to Tally Counter Click – your perfect counting companion, and goodby
 ---
 
 | -------- | -------- |
-| ![Tally Counter Click screenshot 1](../assets/projects/tally-counter-click/1.webp){: loading="lazy"} | ![Tally Counter Click screenshot 2](../assets/projects/tally-counter-click/2.webp){: loading="lazy"} |
+| ![Tally Counter Click screenshot 1](/assets/projects/tally-counter-click/1.webp){: loading="lazy" width="828" height="1792"} | ![Tally Counter Click screenshot 2](/assets/projects/tally-counter-click/2.webp){: loading="lazy" width="828" height="1792"} |
 
 | -------- | -------- | -------- |
-| ![Tally Counter Click screenshot 3](../assets/projects/tally-counter-click/3.webp){: loading="lazy"} | ![Tally Counter Click screenshot 4](../assets/projects/tally-counter-click/4.webp){: loading="lazy"} |
+| ![Tally Counter Click screenshot 3](/assets/projects/tally-counter-click/3.webp){: loading="lazy" width="828" height="1792"} | ![Tally Counter Click screenshot 4](/assets/projects/tally-counter-click/4.webp){: loading="lazy" width="828" height="1792"} |
 
 ---
 

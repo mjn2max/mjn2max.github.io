@@ -1,7 +1,7 @@
 ---
 title: Text Count
 layout: post
-icon: /assets/projects/text-count/Icon-Dark-1024x1024.png
+icon: /assets/projects/text-count/icon.webp
 image: /assets/projects/text-count/Icon-Dark-1024x1024.png
 date: '2023-06-25 18:18:00'
 tag:
@@ -14,10 +14,9 @@ hidden: true
 description: Words & Characters Tracker
 category: project
 author: mjn2max
-externalLink: false
 ---
 
-![Text Count app icon](../assets/projects/text-count/Icon-Dark-1024x1024.png){: .app-icon}
+![Text Count app icon](/assets/projects/text-count/icon.webp){: .app-icon width="160" height="160"}
 
 ---
 
@@ -28,10 +27,10 @@ Text Count is the ultimate tool for writers, students, and professionals who nee
 ---
 
 | -------- | -------- |
-| ![Text Count screenshot 1](../assets/projects/text-count/1.webp){: loading="lazy"} | ![Text Count screenshot 2](../assets/projects/text-count/2.webp){: loading="lazy"} |
+| ![Text Count screenshot 1](/assets/projects/text-count/1.webp){: loading="lazy" width="828" height="1792"} | ![Text Count screenshot 2](/assets/projects/text-count/2.webp){: loading="lazy" width="828" height="1792"} |
 
 | -------- | -------- | -------- |
-| ![Text Count screenshot 3](../assets/projects/text-count/3.webp){: loading="lazy"} | ![Text Count screenshot 4](../assets/projects/text-count/4.webp){: loading="lazy"} |
+| ![Text Count screenshot 3](/assets/projects/text-count/3.webp){: loading="lazy" width="828" height="1792"} | ![Text Count screenshot 4](/assets/projects/text-count/4.webp){: loading="lazy" width="828" height="1792"} |
 
 ---
 

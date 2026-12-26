@@ -1,29 +1,22 @@
 ---
 layout: page
 ---
-
-{% if page.image and page.headerImage %}
-    <img class="title-image" src="{{ page.image }}" alt="{{ page.title }}">
-{% endif %}
-
 <h1 class="title">{{ page.title }}</h1>
 
 <span class="date">
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%A. %B %d, %Y" }}</time>
-    {% if site.read-time %} - {% include read-time.html %}{% endif %}
+    - {% include read-time.html %}
 </span>
 
-{% if site.show-tags %}
-    <div class="post-tags">
-        {% for tag in page.tags %}
-            <a class="item" href="{{ site.url }}/tags/#{{ tag | slugify }}">{{ tag }}</a>
-        {% endfor %}
-    </div>
-{% endif %}
+<div class="post-tags">
+    {% for tag in page.tags %}
+        <a class="item" href="{{ site.url }}/tags/#{{ tag | slugify }}">{{ tag }}</a>
+    {% endfor %}
+</div>
 
-{{content}}
+{{ content }}
 
-{% if site.post-advance-links contains page.category %}
+{% if page.category == "blog" %}
     <div class="blog-navigation">
         {% if page.previous.hidden == false and page.previous.url %}
             <a class="prev" href="{{ site.url }}{{ page.previous.url }}">&laquo; {{ page.previous.title }}</a>
@@ -36,14 +29,6 @@ layout: page
     </div>
 {% endif %}
 
-{% if site.related %}
-    {% include related.html %}
-{% endif %}
+{% include related.html %}
 
-{% if site.show-author %}
-    {% include author.html %}
-{% endif %}
-
-{% if site.disqus.categories contains page.category %}
-    {% include disqus.html %}
-{% endif %}
+{% include author.html %}

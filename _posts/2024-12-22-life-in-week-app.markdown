@@ -13,10 +13,9 @@ hidden: true
 description: Stay motivated and on track towards your goals
 category: project
 author: mjn2max
-externalLink: false
 ---
 
-![Screenshot](../assets/images/coming-soon.jpg)
+![Screenshot](/assets/images/coming-soon.jpg)
 
 ---
 

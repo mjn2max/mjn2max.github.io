@@ -1,7 +1,7 @@
 ---
 title: Lite QR
 layout: post
-icon: /assets/projects/lite-qr/Icon-Dark-1024x1024.png
+icon: /assets/projects/lite-qr/icon.webp
 image: /assets/projects/lite-qr/Icon-Dark-1024x1024.png
 date: '2023-04-08 22:15:00'
 tag:
@@ -14,10 +14,9 @@ hidden: true
 description: Quick & Simple QR Code Scanner
 category: project
 author: mjn2max
-externalLink: false
 ---
 
-![Lite QR app icon](../assets/projects/lite-qr/Icon-Dark-1024x1024.png){: .app-icon}
+![Lite QR app icon](/assets/projects/lite-qr/icon.webp){: .app-icon width="160" height="160"}
 
 ---
 
@@ -28,10 +27,10 @@ Lite QR is the fast, simple, and lightweight app for all your QR code needs. Whe
 ---
 
 | -------- | -------- |
-| ![Lite QR screenshot 1](../assets/projects/lite-qr/1.webp){: loading="lazy"} | ![Lite QR screenshot 2](../assets/projects/lite-qr/2.webp){: loading="lazy"} |
+| ![Lite QR screenshot 1](/assets/projects/lite-qr/1.webp){: loading="lazy" width="828" height="1792"} | ![Lite QR screenshot 2](/assets/projects/lite-qr/2.webp){: loading="lazy" width="828" height="1792"} |
 
 | -------- | -------- | -------- |
-| ![Lite QR screenshot 3](../assets/projects/lite-qr/3.webp){: loading="lazy"} | ![Lite QR screenshot 4](../assets/projects/lite-qr/4.webp){: loading="lazy"} |
+| ![Lite QR screenshot 3](/assets/projects/lite-qr/3.webp){: loading="lazy" width="828" height="1792"} | ![Lite QR screenshot 4](/assets/projects/lite-qr/4.webp){: loading="lazy" width="828" height="1792"} |
 
 ---
 

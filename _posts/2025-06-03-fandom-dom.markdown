@@ -1,7 +1,7 @@
 ---
 title: Fandom Đóm
 layout: post
-icon: /assets/projects/fandom-dom/Icon-Dark-1024x1024.png
+icon: /assets/projects/fandom-dom/icon.webp
 image: /assets/projects/fandom-dom/Icon-Dark-1024x1024.png
 date: 2025-06-03 22:00
 tag:
@@ -14,10 +14,9 @@ hidden: true
 description: Let your light shine, Đóm!
 category: project
 author: mjn2max
-externalLink: false
 ---
 
-![Fandom Đóm app icon](../assets/projects/fandom-dom/Icon-Dark-1024x1024.png){: .app-icon}
+![Fandom Đóm app icon](/assets/projects/fandom-dom/icon.webp){: .app-icon width="160" height="160"}
 
 ---
 
@@ -28,10 +27,10 @@ Turn your phone into a glowing firefly for your favorite fandom! Whether you’r
 ---
 
 | -------- | -------- |
-| ![Fandom Đóm screenshot 1](../assets/projects/fandom-dom/1.webp){: loading="lazy"} | ![Fandom Đóm screenshot 2](../assets/projects/fandom-dom/2.webp){: loading="lazy"} |
+| ![Fandom Đóm screenshot 1](/assets/projects/fandom-dom/1.webp){: loading="lazy" width="828" height="1800"} | ![Fandom Đóm screenshot 2](/assets/projects/fandom-dom/2.webp){: loading="lazy" width="828" height="1800"} |
 
 | -------- | -------- | -------- |
-| ![Fandom Đóm screenshot 3](../assets/projects/fandom-dom/3.webp){: loading="lazy"} | ![Fandom Đóm screenshot 4](../assets/projects/fandom-dom/4.webp){: loading="lazy"} |
+| ![Fandom Đóm screenshot 3](/assets/projects/fandom-dom/3.webp){: loading="lazy" width="828" height="1800"} | ![Fandom Đóm screenshot 4](/assets/projects/fandom-dom/4.webp){: loading="lazy" width="828" height="1800"} |
 
 ---
 

@@ -13,10 +13,9 @@ hidden: true
 description: Fast, Smart, Reliable Calculator
 category: project
 author: mjn2max
-externalLink: false
 ---
 
-![Screenshot](../assets/images/coming-soon.jpg)
+![Screenshot](/assets/images/coming-soon.jpg)
 
 ---
 
@@ -26,7 +25,7 @@ Whether you’re solving basic math problems, calculating tips, or tackling comp
 
 ---
 
-![Screenshot](../assets/images/coming-soon.jpg)
+![Screenshot](/assets/images/coming-soon.jpg)
 
 ---
 

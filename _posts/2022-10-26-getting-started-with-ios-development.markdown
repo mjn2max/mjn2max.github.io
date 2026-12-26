@@ -3,7 +3,6 @@ title: Getting Started with iOS Development
 layout: post
 date: "2022-10-26 19:30:00"
 image: "/assets/blog/app-development.jpg"
-headerImage: false
 tag:
   - ios
   - development
@@ -19,7 +18,7 @@ description:
 
 iOS is Apple's mobile operating system that runs on iPhones. With the increasing popularity of Apple devices, there has been a growing demand for iOS developers who can create engaging and user-friendly apps for the platform. If you're interested in developing for iOS, this simple guide will get you started.
 
-![App Development illustration](../assets/blog/app-development.jpg)
+![App Development illustration](/assets/blog/app-development.webp){: width="1120" height="747"}
 
 <figcaption class="caption">App Development - <a href="https://www.freepik.com">Designed by Freepik</a></figcaption>
 

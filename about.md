@@ -4,7 +4,7 @@ description: About Huy D., an iOS developer working with Swift, SwiftUI and UIKi
 layout: page
 ---
 
-![Profile Image]({% if site.external-image %}{{ site.picture }}{% else %}{{ site.url }}/{{ site.picture }}{% endif %})
+<img src="{{ site.picture }}" alt="Huy D." width="400" height="400">
 
 <p>Hello friends,</p>
 
