@@ -1,3 +1,7 @@
+{{ define "head" }}
+{{ $me := dict "@type" "Person" "name" site.Title "url" .Permalink "jobTitle" site.Params.tagline "sameAs" (slice (printf "https://github.com/%s" site.Params.github) (printf "https://twitter.com/%s" site.Params.twitter)) }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" .Permalink "description" site.Params.description "author" $me | jsonify | safeJS }}</script>
+{{ end }}
 {{ define "main" }}
 {{ $apps := where site.RegularPages "Section" "apps" }}
 {{ $posts := where site.RegularPages "Section" "blog" }}
@@ -35,16 +39,17 @@
   <ul class="posts">{{ range first 5 $posts.ByDate.Reverse }}{{ partial "post-row.html" (dict "page" . "format" "Jan 2, 2006") }}{{ end }}</ul>
 </section>
 
-<section id="about">
-  <h2>About me</h2>
+<section id="about" aria-labelledby="about-title">
   <div class="about">
-    {{ $me := (resources.Get "images/profile.webp").Resize "168x webp" }}
-    <img src="{{ $me.RelPermalink }}" alt="" width="84" height="84" loading="lazy">
+    {{ $me := (resources.Get "images/profile.webp").Resize "400x webp" }}
+    <img src="{{ $me.RelPermalink }}" alt="Portrait of {{ site.Title }}" width="200" height="200" loading="lazy">
     <div>
+      <h2 id="about-title">{{ delimit .Params.greeting "<br>" | safeHTML }}</h2>
       {{ .Content }}
-      <p class="links"><a href="https://github.com/{{ site.Params.github }}">GitHub</a><a href="mailto:{{ site.Params.email }}">Email</a><a href="/feed.xml">Feed</a></p>
-      <details><summary>Skills</summary><ul>{{ range .Params.skills }}<li>{{ . }}</li>{{ end }}</ul></details>
+      <p class="actions"><a class="button" href="mailto:{{ site.Params.email }}">Email me</a><a href="https://github.com/{{ site.Params.github }}">GitHub</a></p>
     </div>
   </div>
+  <h3>What I work with</h3>
+  <dl class="skills">{{ range .Params.skills }}<div><dt>{{ .name }}</dt><dd>{{ .items }}</dd></div>{{ end }}</dl>
 </section>
 {{ end }}

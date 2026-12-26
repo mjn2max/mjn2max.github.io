@@ -10,13 +10,13 @@ price: Free
 featured: 2 # position on Home
 resources:
   - src: screenshot-1.webp
-    title: "Text Count screenshot 1"
+    title: "Empty text field with word and character counts"
   - src: screenshot-2.webp
-    title: "Text Count screenshot 2"
+    title: "Counts updating while typing"
   - src: screenshot-3.webp
-    title: "Text Count screenshot 3"
+    title: "Word and character counts for a sentence"
   - src: screenshot-4.webp
-    title: "Text Count screenshot 4"
+    title: "Confirming before clearing the text"
 ---
 
 ## Unlock the Power of Precision with Text Count!

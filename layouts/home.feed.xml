@@ -17,7 +17,7 @@
     <id>https://mjn2max.github.io{{ strings.TrimSuffix "/" .RelPermalink }}</id>
     <author><name>{{ site.Title }}</name></author>
     <summary>{{ .Description }}</summary>
-    <content type="html" xml:base="{{ .Permalink }}">{{ .Content | replaceRE `(src|srcset)="/` (printf `$1="%s` (absURL "")) | html }}</content>
+    <content type="html" xml:base="{{ .Permalink }}">{{ .Content | replaceRE ` (srcset|sizes)="[^"]*"` "" | replaceRE `(src|href)="/` (printf `$1="%s` (absURL "/")) | html }}</content>
   </entry>
   {{ end }}
 </feed>

@@ -2,16 +2,21 @@
 hero:
   app: random-now # folder name in content/apps
   headline: Let chance decide.
-  text: Random Now picks names, colors, dates and more in one tap.
+  text: Random Now picks numbers, colors, dates and more in one tap.
+greeting:
+  - Hi, I’m Huy.
+  - I make small apps that do one job well.
 skills:
-  - "Languages: Swift, Objective-C, Kotlin, Java, Python."
-  - "Frameworks: SwiftUI, UIKit, Combine, Dispatch, XCTest, Selenium."
-  - "Software: Xcode, Android Studio, IntelliJ, Visual Studio Code, Figma."
-  - "Tools: Terminal, Git, GitHub, Bitbucket, Sourcetree, Jira."
-  - "Databases: SwiftData, Core Data, SQLite, Firebase, Realm, MongoDB."
-  - "Design Patterns: MVVM, MVC, VIPER, Singleton, Delegation, Observation."
-  - "Quality Control: TDD, BDD, Unit Testing, UI Testing, Automated Testing."
-  - "Platforms: iOS, macOS, watchOS, tvOS, Android, Web."
+  - name: Languages
+    items: Swift, Objective-C, Kotlin, Java, Python
+  - name: Frameworks
+    items: SwiftUI, UIKit, Combine, Dispatch, XCTest, Selenium
+  - name: Databases
+    items: SwiftData, Core Data, SQLite, Firebase, Realm, MongoDB
+  - name: Platforms
+    items: iOS, macOS, watchOS, tvOS, Android, Web
 ---
 
-I'm Huy, an iOS developer with 8+ years of experience in mobile app development and software engineering. I make small, focused apps that do one job well, and I also run [codepassion.dev](https://codepassion.dev/).
+I'm an iOS developer with 8+ years of experience. I work mainly with Swift, SwiftUI and UIKit, and I also build for Android.
+
+I also run [codepassion.dev](https://codepassion.dev/), where I keep software engineering knowledge simple and organized. Away from the keyboard, I enjoy music and traveling.

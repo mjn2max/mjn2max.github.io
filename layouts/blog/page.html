@@ -10,7 +10,7 @@
     <p><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time> · {{ .ReadingTime }} min read</p>
   </header>
   <div class="prose">{{ .Content }}</div>
-  {{ with .GetTerms "tags" }}<p class="tags">{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>{{ end }}
+  {{ with .GetTerms "tags" }}<p class="tags">{{ range . }}<a href="{{ .RelPermalink }}">{{ partial "term-name.html" . }}</a>{{ end }}</p>{{ end }}
   {{ range .Params.apps }}{{ with site.GetPage (printf "/apps/%s" .) }}{{ partial "app-row.html" . }}{{ else }}{{ errorf "%s: app %q not found" $.Path . }}{{ end }}{{ end }}
   <footer class="author">
     {{ $me := (resources.Get "images/profile.webp").Resize "112x webp" }}

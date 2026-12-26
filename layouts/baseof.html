@@ -10,7 +10,7 @@
 <main id="main">
 {{ block "main" . }}{{ end }}
 </main>
-<footer>© {{ now.Year }} {{ site.Title }}</footer>
+<footer><span>© {{ now.Year }} {{ site.Title }}</span><a href="/feed.xml">Feed</a></footer>
 {{ partial "search.html" . }}
 </body>
 </html>

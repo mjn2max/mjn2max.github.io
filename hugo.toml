@@ -21,6 +21,15 @@ showFiltersFrom = 30
 appCategories = ["Productivity", "Utilities", "Lifestyle", "Health", "Education", "Photo and video", "Finance", "Games", "Travel", "Developer tools"]
 appPlatforms = ["iPhone", "iPad", "Mac", "Vision Pro", "Apple Watch", "Apple TV", "Android"]
 
+# What search engines call each platform.
+[params.systems]
+iPhone = "iOS"
+iPad = "iPadOS"
+Mac = "macOS"
+"Vision Pro" = "visionOS"
+"Apple Watch" = "watchOS"
+"Apple TV" = "tvOS"
+
 [pagination]
 pagerSize = 60
 

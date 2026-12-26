@@ -5,7 +5,7 @@ date: 2022-12-09T21:30:00Z
 tags: [motivation, development, programming]
 ---
 
-### Foreword
+## Foreword
 
 As a software developer, it is crucial to continuously improve your skills and stay up-to-date with the latest technologies and industry trends. In this fast-paced and ever-evolving field, staying focused and disciplined can often be challenging. However, with the right approach and mindset, it is possible to develop a strong foundation for success.
 
@@ -29,7 +29,7 @@ Here are some tips to help you keep learning, stay focused, and maintain self-di
 
 ---
 
-### Summary
+## Summary
 
 By following these tips, you can develop the habits of self-discipline and focus, which are essential for success in software development. Stay committed to your goals, be willing to learn, and never stop pushing yourself to be better.
 

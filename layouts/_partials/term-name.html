@@ -1,0 +1,2 @@
+{{- /* "motivation" shows as "Motivation"; names with their own capitals, like iOS, stay. */ -}}
+{{- return cond (eq .Title (lower .Title)) (strings.FirstUpper .Title) .Title -}}
