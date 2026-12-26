@@ -6,7 +6,7 @@ url: /fandom-dom/privacy/
 
 [Đọc bằng tiếng Việt](#tieng-viet)
 
-Effective date: December 25, 2026
+Effective date: December 26, 2026
 
 Fandom Đóm is a concert lightstick app for iPhone and iPad, made by Huy D. (“we”).
 
@@ -24,15 +24,13 @@ We cannot see any of this. If you back up your device, for example to iCloud, th
 
 ## What the app uses on your device
 
-- **Motion:** in concert mode, the app reads the motion sensor to notice when you shake the device. The readings are used at once and are not saved. You can turn this off with “Shake for butterflies” in Settings.
+- **Motion:** in concert mode, the app reads the motion sensor to notice when you shake the device. The readings are used at once and are not saved.
 - **Flashlight:** the app turns the flashlight on and off. It does not take photos or videos.
-- **Photos:** if you choose to save your lightstick picture, iOS may ask for permission to add it to Photos. The app cannot see your other photos.
 
-The app does not use your microphone or your location. You set the beat by tapping.
+The app does not use your microphone, your location or your photos. You set the beat by tapping.
 
 ## What you choose to share
 
-- **Your picture:** it shows your light color and, if you include it, your message. It goes only where you send it, and the app you send it with has its own privacy policy.
 - **Your QR code:** it holds only your light color and beat. Anyone who scans it can copy them. It does not contain your name or your message.
 
 ## Other companies
@@ -47,9 +45,9 @@ If you email us, we receive your address and what you write. We use them only to
 
 ## Keeping and deleting your data
 
-What the app saves stays on your device until you change it or delete the app. You can delete recent messages one at a time in the app. Deleting the app removes everything it saved there. Copies in a backup last as long as the backup does. Pictures you saved or sent are not removed.
+What the app saves stays on your device until you change it or delete the app. You can delete recent messages one at a time in the app. Deleting the app removes everything it saved there. Copies in a backup last as long as the backup does.
 
-You can change your mind about Photos access at any time in the Settings app. To ask about, correct or delete an email you sent us, write to the address below.
+To ask about, correct or delete an email you sent us, write to the address below.
 
 ## Children
 
@@ -69,7 +67,7 @@ Questions about privacy: [appstore@codepassion.dev](mailto:appstore@codepassion.
 
 # Chính sách quyền riêng tư của Fandom Đóm {#tieng-viet}
 
-Ngày có hiệu lực: 25 tháng 12, 2026
+Ngày có hiệu lực: 26 tháng 12, 2026
 
 Fandom Đóm là ứng dụng lightstick cho iPhone và iPad, do Huy D. (“chúng tôi”) phát triển.
 
@@ -87,15 +85,13 @@ Chúng tôi không thể xem những thông tin này. Nếu bạn sao lưu thi�
 
 ## Những gì ứng dụng sử dụng trên thiết bị
 
-- **Chuyển động:** trong chế độ concert, ứng dụng đọc cảm biến chuyển động để biết khi nào bạn lắc máy. Dữ liệu này được dùng ngay và không được lưu lại. Bạn có thể tắt mục “Lắc để thả bướm” trong phần Cài đặt của ứng dụng.
+- **Chuyển động:** trong chế độ concert, ứng dụng đọc cảm biến chuyển động để biết khi nào bạn lắc máy. Dữ liệu này được dùng ngay và không được lưu lại.
 - **Đèn pin:** ứng dụng bật và tắt đèn pin. Ứng dụng không chụp ảnh hay quay video.
-- **Ảnh:** nếu bạn chọn lưu ảnh lightstick, iOS có thể hỏi quyền thêm ảnh vào ứng dụng Ảnh. Fandom Đóm không thể xem các ảnh khác của bạn.
 
-Ứng dụng không dùng micrô hay vị trí của bạn. Bạn đặt nhịp bằng cách chạm.
+Ứng dụng không dùng micrô, vị trí hay ảnh của bạn. Bạn đặt nhịp bằng cách chạm.
 
 ## Những gì bạn chọn chia sẻ
 
-- **Ảnh lightstick:** ảnh có màu đèn và, nếu bạn chọn kèm theo, lời nhắn của bạn. Ảnh chỉ được gửi đến nơi bạn chọn, và ứng dụng bạn dùng để gửi có chính sách quyền riêng tư riêng.
 - **Mã QR:** mã chỉ chứa màu đèn và nhịp của bạn. Ai quét mã cũng có thể sao chép chúng. Mã không chứa tên hay lời nhắn của bạn.
 
 ## Các công ty khác
@@ -110,9 +106,9 @@ Nếu bạn gửi email, chúng tôi nhận được địa chỉ email và nộ
 
 ## Lưu giữ và xóa dữ liệu
 
-Những gì ứng dụng lưu sẽ ở trên thiết bị cho đến khi bạn thay đổi hoặc xóa ứng dụng. Bạn có thể xóa từng lời nhắn gần đây trong ứng dụng. Khi bạn xóa ứng dụng, mọi thứ ứng dụng đã lưu trên máy cũng bị xóa. Dữ liệu trong bản sao lưu còn tồn tại cho đến khi bản sao lưu bị xóa. Ảnh bạn đã lưu hoặc gửi đi không bị xóa theo.
+Những gì ứng dụng lưu sẽ ở trên thiết bị cho đến khi bạn thay đổi hoặc xóa ứng dụng. Bạn có thể xóa từng lời nhắn gần đây trong ứng dụng. Khi bạn xóa ứng dụng, mọi thứ ứng dụng đã lưu trên máy cũng bị xóa. Dữ liệu trong bản sao lưu còn tồn tại cho đến khi bản sao lưu bị xóa.
 
-Bạn có thể thay đổi quyền truy cập Ảnh bất cứ lúc nào trong ứng dụng Cài đặt của máy. Để hỏi về, sửa hoặc xóa email bạn đã gửi, hãy viết cho chúng tôi theo địa chỉ bên dưới.
+Để hỏi về, sửa hoặc xóa email bạn đã gửi, hãy viết cho chúng tôi theo địa chỉ bên dưới.
 
 ## Trẻ em
 
