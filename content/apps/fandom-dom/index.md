@@ -9,28 +9,29 @@ google_play: soon
 featured: 6 # position on Home
 resources:
   - src: screenshot-1.webp
-    title: "Fandom Đóm screenshot 1"
+    title: "Đóm the firefly glowing gold, with the color and beat controls"
   - src: screenshot-2.webp
-    title: "Fandom Đóm screenshot 2"
+    title: "Concert mode in pink, with a message under Đóm"
   - src: screenshot-3.webp
-    title: "Fandom Đóm screenshot 3"
+    title: "An LED message scrolling along the screen"
   - src: screenshot-4.webp
-    title: "Fandom Đóm screenshot 4"
+    title: "The QR code that friends scan to match your light"
 ---
 
-## Fandom Đóm: Light Up the Moment with Heartbeat & Glow
+## A lightstick in your pocket
 
-Turn your phone into a glowing firefly for your favorite fandom! Whether you’re syncing lights to the beat, choosing between flashlight or screen glow, or shining together in a sea of stars, Fandom Đóm brings fans closer than ever.
+Đóm is a little firefly that glows to the beat while butterflies fly around it. Pick your fandom’s color, tap along to the song, and hold up your phone. It’s made for iPhone and iPad, in English and Vietnamese.
 
-## Why Choose Fandom Đóm?
+## What It Does
 
-- Heartbeat Light Mode: Flash to the rhythm of a heartbeat – create vibrant, emotional firefly effects that light up every fandom moment.
-- Flash or Screen Glow: Choose between using your flashlight or screen glow – flexible for any space or mood.
-- Customizable Light Speed: Adjust the flashing speed – from gentle twinkles to bold bursts, you control every pulse of light.
-- Simple & Intuitive: Minimalist and easy to use – just a few taps to join a glowing sky of fandom connection.
+- Beat: Tap along to the music, or set a tempo from 60 to 180 BPM. Keep tapping until the button is full, and the light stays with the song.
+- Color: Choose one of six colors, pick your fandom’s own, or let the color show change it every eight beats.
+- Concert mode: The whole screen lights up at full brightness and stays awake. Tap or shake for butterflies, and swipe to change color.
+- Flashlight: On devices that have one, it pulses with the beat too.
+- LED message: Write up to 40 characters and hold up your phone sideways to show them in big scrolling letters.
+- Light up together: Phones set to the same BPM pulse together, with no network. Or let friends scan your QR code to copy your color and exact beat.
+- Private: No account, ads or tracking.
 
-## Perfect For:
+## Gentle on the Eyes
 
-- Lighting up concerts, fan meetings, or livestreams with synchronized glow.
-- Creating a sea of “fireflies” to support your favorite artist or idol.
-- Expressing your fandom spirit without needing any complex setup.
+Flashing lights can affect people with photosensitive epilepsy. The light never flashes more than 3 times a second, and Gentle light softens the screen and keeps the flashlight steady.
