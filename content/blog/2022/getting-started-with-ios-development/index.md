@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with iOS Development"
-description: "This is a brief article showing some of the minimum requirements you should prepare to become an iOS Developer."
+description: "A short guide to starting iOS development: the tools you need, learning Swift, and useful resources."
 date: 2022-10-26T19:30:00Z
 tags: [ios, development, programming]
 ---
