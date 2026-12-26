@@ -28,13 +28,13 @@ Lite QR is the fast, simple, and lightweight app for all your QR code needs. Whe
 
 ## Why Choose Lite QR?
 
-- Scan QR Codes and Barcodes: Read QR codes and common barcodes, with flashlight and zoom for the hard ones.
-- Scan from Photos: Read codes in your screenshots and saved images.
-- One-Tap Actions: Open links, join Wi-Fi, call, text, email, add contacts, or open places in Maps.
-- Link Safety Warnings: Get a warning before you open a link that looks risky.
-- Create Your Own: Make codes for links, text, Wi-Fi, contacts, email, phone numbers, and messages.
-- History & Bookmarks: Find past scans with search, and bookmark the ones you use most.
-- Private: No accounts, ads or tracking. Your scans and codes stay on your device.
+- **Scan QR Codes and Barcodes:** Read QR codes and common barcodes, with flashlight and zoom for the hard ones.
+- **Scan from Photos:** Read codes in your screenshots and saved images.
+- **One-Tap Actions:** Open links, join Wi-Fi, call, text, email, add contacts, or open places in Maps.
+- **Link Safety Warnings:** Get a warning before you open a link that looks risky.
+- **Create Your Own:** Make codes for links, text, Wi-Fi, contacts, email, phone numbers, and messages.
+- **History & Bookmarks:** Find past scans with search, and bookmark the ones you use most.
+- **Private:** No accounts, ads or tracking. Your scans and codes stay on your device.
 
 ## Perfect For:
 

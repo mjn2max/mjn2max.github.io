@@ -1,7 +1,7 @@
 {{- with .Page.Resources.Get .Destination -}}
   {{- $small := .Resize (printf "%dx webp" (math.Min .Width 720 | int)) -}}
   {{- $big := .Resize (printf "%dx webp" (math.Min .Width 1360 | int)) -}}
-  <img src="{{ $big.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $big.RelPermalink }} {{ $big.Width }}w" sizes="(max-width: 720px) 100vw, 680px" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="{{ $.Text }}"{{ if gt $.Ordinal 0 }} loading="lazy"{{ end }}>
+  <img src="{{ $big.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $big.RelPermalink }} {{ $big.Width }}w" sizes="(max-width: 720px) 100vw, 680px" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="{{ $.Text }}"{{ if gt $.Ordinal 0 }} loading="lazy"{{ else }} fetchpriority="high"{{ end }}>
 {{- else -}}
   {{- errorf "%s: image %q not found next to the page" .Page.Path .Destination -}}
 {{- end -}}

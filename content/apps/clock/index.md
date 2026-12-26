@@ -26,9 +26,9 @@ Clock understands plain words. Type "pasta 9 min" to start a timer, "wake 6:45 w
 
 ## What It Does
 
-- Timers: Run several at once, chain focus and break times, and save the ones you use most.
-- Alarms: Set them once or on chosen days, and skip one morning without turning the alarm off. On iPhone and iPad they ring even in silent mode.
-- People: See each person's local time, whether they're working, and the best time for everyone to meet.
-- Travel: Alarms follow the local time where you are, and your home time stays in view.
-- Mac: Clock lives in the menu bar. Alarms and timers there are notifications, so they ring while your Mac is awake.
-- Private: No account, ads or tracking. Sync uses your own iCloud, and you can turn it off.
+- **Timers:** Run several at once, chain focus and break times, and save the ones you use most.
+- **Alarms:** Set them once or on chosen days, and skip one morning without turning the alarm off. On iPhone and iPad they ring even in silent mode.
+- **People:** See each person's local time, whether they're working, and the best time for everyone to meet.
+- **Travel:** Alarms follow the local time where you are, and your home time stays in view.
+- **Mac:** Clock lives in the menu bar. Alarms and timers there are notifications, so they ring while your Mac is awake.
+- **Private:** No account, ads or tracking. Sync uses your own iCloud, and you can turn it off.

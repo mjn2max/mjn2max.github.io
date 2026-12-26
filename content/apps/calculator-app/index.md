@@ -15,12 +15,12 @@ Whether you’re solving basic math problems, calculating tips, or tackling comp
 
 ## Why Choose Calculator App?
 
-- Basic Calculator: Perform everyday calculations with ease—addition, subtraction, multiplication, and division.
-- Scientific Calculator: Solve advanced problems with functions like trigonometry, exponents, logarithms, and more.
-- History & Memory: Keep track of your calculations and save important results for future reference.
-- Customizable Themes: Choose your preferred look with sleek, modern themes.
-- Percentage & Tips: Quickly calculate percentages, discounts, and tips with built-in shortcuts.
-- Lightweight & Fast: Optimized for speed and performance without draining your device.
+- **Basic Calculator:** Perform everyday calculations with ease—addition, subtraction, multiplication, and division.
+- **Scientific Calculator:** Solve advanced problems with functions like trigonometry, exponents, logarithms, and more.
+- **History & Memory:** Keep track of your calculations and save important results for future reference.
+- **Customizable Themes:** Choose your preferred look with sleek, modern themes.
+- **Percentage & Tips:** Quickly calculate percentages, discounts, and tips with built-in shortcuts.
+- **Lightweight & Fast:** Optimized for speed and performance without draining your device.
 
 ## Perfect For:
 

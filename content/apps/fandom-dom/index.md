@@ -24,13 +24,13 @@ resources:
 
 ## What It Does
 
-- Beat: Tap along to the music, or set a tempo from 60 to 180 BPM. Keep tapping until the button is full, and the light stays with the song.
-- Color: Choose one of six colors, pick your fandom’s own, or let the color show change it every eight beats.
-- Concert mode: The whole screen lights up at full brightness and stays awake. Tap or shake for butterflies, and swipe to change color.
-- Flashlight: On devices that have one, it pulses with the beat too.
-- LED message: Write up to 40 characters and hold up your phone sideways to show them in big scrolling letters.
-- Light up together: Phones set to the same BPM pulse together, with no network. Or let friends scan your QR code to copy your color and exact beat.
-- Private: No account, ads or tracking.
+- **Beat:** Tap along to the music, or set a tempo from 60 to 180 BPM. Keep tapping until the button is full, and the light stays with the song.
+- **Color:** Choose one of six colors, pick your fandom’s own, or let the color show change it every eight beats.
+- **Concert mode:** The whole screen lights up at full brightness and stays awake. Tap or shake for butterflies, and swipe to change color.
+- **Flashlight:** On devices that have one, it pulses with the beat too.
+- **LED message:** Write up to 40 characters and hold up your phone sideways to show them in big scrolling letters.
+- **Light up together:** Phones set to the same BPM pulse together, with no network. Or let friends scan your QR code to copy your color and exact beat.
+- **Private:** No account, ads or tracking.
 
 ## Gentle on the Eyes
 

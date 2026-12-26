@@ -25,11 +25,11 @@ Text Count is the ultimate tool for writers, students, and professionals who nee
 
 ## Why Choose Text Count?
 
-- Real-Time Word & Character Count: See your stats update instantly as you type, paste, or edit text.
-- Effortless Multi-Line Input: Write freely with a scrollable, distraction-free text editor.
-- Clear All with One Tap: Quickly erase all text with the Clear button for a fresh start.
-- Smooth Scrolling: Easily navigate through long-form text while staying focused.
-- Adaptive Design: Optimized for all screen sizes, so your words are always within reach.
+- **Real-Time Word & Character Count:** See your stats update instantly as you type, paste, or edit text.
+- **Effortless Multi-Line Input:** Write freely with a scrollable, distraction-free text editor.
+- **Clear All with One Tap:** Quickly erase all text with the Clear button for a fresh start.
+- **Smooth Scrolling:** Easily navigate through long-form text while staying focused.
+- **Adaptive Design:** Optimized for all screen sizes, so your words are always within reach.
 
 ## Perfect For:
 

@@ -25,11 +25,11 @@ Say hello to Tally Counter Click – your perfect counting companion, and goodby
 
 ## Why Choose Tally Counter?
 
-- Tap to Count: Increase your count effortlessly with the large, responsive main button.
-- Minus the Count: Need to adjust? Decrease the count instantly with the “Minus” button.
-- Reset Anytime: Start fresh whenever you need with the reset option.
-- Save Your Counts: Record and keep track of your progress at any time.
-- User-Friendly Interface: A clean and minimalist design makes navigation a breeze.
+- **Tap to Count:** Increase your count effortlessly with the large, responsive main button.
+- **Minus the Count:** Need to adjust? Decrease the count instantly with the “Minus” button.
+- **Reset Anytime:** Start fresh whenever you need with the reset option.
+- **Save Your Counts:** Record and keep track of your progress at any time.
+- **User-Friendly Interface:** A clean and minimalist design makes navigation a breeze.
 
 ## Perfect For:
 

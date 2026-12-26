@@ -17,7 +17,7 @@
     <p class="actions">{{ with partial "store-url.html" . }}<a class="button" href="{{ . }}">Get on the App Store</a>{{ end }}<a href="{{ .RelPermalink }}">See more<span class="visually-hidden"> about {{ .Title }}</span></a></p>
   </div>
   <div class="shots">
-    {{ range first 2 (.Resources.Match "screenshot-*") }}{{ $img := .Resize "376x webp" }}<img src="{{ $img.RelPermalink }}" alt="{{ .Title }}" width="188" height="{{ div (mul 188 $img.Height) $img.Width }}">{{ end }}
+    {{ range $i, $_ := first 2 (.Resources.Match "screenshot-*") }}{{ $img := .Resize "376x webp" }}<img src="{{ $img.RelPermalink }}" alt="{{ .Title }}" width="188" height="{{ div (mul 188 $img.Height) $img.Width }}"{{ if eq $i 0 }} fetchpriority="high"{{ end }}>{{ end }}
   </div>
 </section>
 {{ else }}{{ errorf "content/_index.md: hero app %q not found" $hero.app }}{{ end }}

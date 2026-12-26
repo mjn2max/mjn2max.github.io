@@ -28,7 +28,7 @@
   {{ $shots := .Resources.Match "screenshot-*" }}
   {{ with $shots }}
   <div class="gallery" tabindex="0" role="group" aria-label="Screenshots">
-    {{ range . }}{{ if gt .Height .Width }}{{ $s := .Resize "248x webp" }}{{ $l := .Resize "496x webp" }}<img src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 248w, {{ $l.RelPermalink }} 496w" sizes="(max-width: 700px) 172px, 236px" alt="{{ .Title }}" width="{{ $l.Width }}" height="{{ $l.Height }}">{{ end }}{{ end }}
+    {{ range $i, $_ := . }}{{ if gt .Height .Width }}{{ $s := .Resize "248x webp" }}{{ $l := .Resize "496x webp" }}<img src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 248w, {{ $l.RelPermalink }} 496w" sizes="(max-width: 700px) 172px, 236px" alt="{{ .Title }}" width="{{ $l.Width }}" height="{{ $l.Height }}"{{ if eq $i 0 }} fetchpriority="high"{{ end }}>{{ end }}{{ end }}
   </div>
   {{ end }}
   <div class="columns">
