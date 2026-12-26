@@ -57,6 +57,12 @@ Turn your phone into a glowing firefly for your favorite fandom! Whether you’r
 
 ---
 
+**Privacy**
+
+Read the [Fandom Đóm Privacy Policy](/fandom-dom/privacy/).
+
+---
+
 **Support & Assistance**
 
 Need help? Have questions or feedback?\
