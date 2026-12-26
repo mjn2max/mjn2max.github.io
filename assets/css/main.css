@@ -44,7 +44,7 @@ body > footer { display: flex; justify-content: space-between; margin: 72px 0 40
   flex: 1; max-width: 380px; margin: 0 auto; display: flex; align-items: center; gap: 10px;
   border: 0; border-radius: 10px; background: var(--card); color: var(--muted); padding: 8px 12px; font-size: 15px; text-align: left; cursor: pointer;
 }
-.find + nav { margin-left: 0; }
+.find:not([hidden]) + nav { margin-left: 0; }
 .find span { flex: 1; }
 kbd { font-family: inherit; font-size: 12px; border: 1px solid var(--line); border-radius: 5px; padding: 0 6px; }
 
@@ -196,6 +196,16 @@ kbd { font-family: inherit; font-size: 12px; border: 1px solid var(--line); bord
 }
 @media (min-width: 701px) and (max-width: 940px) { .skills { grid-template-columns: 1fr 1fr; } .about { grid-template-columns: 150px 1fr; gap: 32px; padding: 36px; } }
 @media (hover: none), (max-width: 700px) { .qr { display: none; } }
+
+/* Paper is white, also when the screen is dark. */
+@media print {
+  :root { color-scheme: light; --bg: #fff; --fg: #000; --muted: #444; --accent: #4b0082; --line: #ccc; --card: #fff; --pill: #fff; --edge: #ccc; }
+  body { max-width: none; padding: 0; font-size: 11pt; }
+  .nav nav, .find, .skip, .search, .author .links, .more, .chips, body > footer a { display: none; }
+  .button { color: var(--fg); padding: 0; text-decoration: underline; }
+  h1, h2, h3 { break-after: avoid; }
+  img, .row, .facts div { break-inside: avoid; }
+}
 
 @view-transition { navigation: auto; }
 ::view-transition-group(root) { animation-duration: .15s; }

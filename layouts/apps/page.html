@@ -35,7 +35,7 @@
     <div class="prose">
       {{ .Content }}
       {{ range $shots }}{{ if gt .Width .Height }}{{ $l := .Resize "1280x webp" }}<img src="{{ $l.RelPermalink }}" alt="{{ .Title }}" width="{{ $l.Width }}" height="{{ $l.Height }}" loading="lazy">{{ end }}{{ end }}
-      {{ with .Params.updates }}<h2>What's new</h2>{{ range . }}<h3>{{ .version }}</h3>{{ .notes | markdownify }}{{ end }}{{ end }}
+      {{ with .Params.updates }}<h2>What's new</h2>{{ range . }}<h3>{{ .version }}</h3><p>{{ .notes | markdownify }}</p>{{ end }}{{ end }}
     </div>
     <dl class="facts">
       {{ with .Params.price }}<div><dt>Price</dt><dd>{{ . }}</dd></div>{{ end }}

@@ -10,7 +10,7 @@ disableKinds = ["rss"]
 
 [params]
 tagline = "iOS Developer"
-description = "Huy D. is an iOS developer. Apps for iPhone and Android, plus notes on iOS development and working well as a developer."
+description = "Huy D. is an iOS developer. Apps for iPhone and iPad, plus notes on iOS development and working well as a developer."
 email = "appstore@codepassion.dev"
 github = "mjn2max"
 twitter = "mjn2max"

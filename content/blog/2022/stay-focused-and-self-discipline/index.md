@@ -1,6 +1,6 @@
 ---
 title: "Stay Focused, and Self-Discipline"
-description: "It's important to keep yourself up to date with the fast changing technology. From that, you are ensuring your knowledge won't be out of date and you will stay on top of changing demands of the workplace."
+description: "Five tips to keep learning, stay focused and build self-discipline as a developer."
 date: 2022-12-09T21:30:00Z
 tags: [motivation, development, programming]
 ---

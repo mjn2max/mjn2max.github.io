@@ -1,5 +1,5 @@
 ---
 title: Apps
-description: iPhone and Android apps made by Huy D.
+description: Apps for iPhone, iPad and Mac made by Huy D.
 aliases: [/projects/]
 ---

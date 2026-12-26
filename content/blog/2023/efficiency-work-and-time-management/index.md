@@ -1,6 +1,6 @@
 ---
 title: "Efficiency Work, and Time Management"
-description: "Efficiency Work and Time Management make yourself a better version."
+description: "Seven tips for managing time and working efficiently as a software developer."
 date: 2023-02-12T08:30:00Z
 tags: [motivation, development, programming]
 ---

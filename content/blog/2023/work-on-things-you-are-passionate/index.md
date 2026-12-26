@@ -1,6 +1,6 @@
 ---
 title: "Work On Things You Are Passionate About"
-description: "Work on Things We Really Love"
+description: "Why working on things you love makes you a better and happier developer."
 date: 2023-01-15T22:30:00Z
 tags: [motivation, development, programming]
 ---
