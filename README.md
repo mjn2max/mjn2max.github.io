@@ -1,32 +1,65 @@
 # mjn2max.github.io
 
-Source of [mjn2max.github.io](https://mjn2max.github.io), a Jekyll site hosted on GitHub Pages. Pushing to `main` publishes it.
+The site of Huy D.: apps, blog posts and privacy pages. Built with [Hugo](https://gohugo.io), published by GitHub Actions.
 
-## Run it locally
-
-Needs the Ruby version in `.ruby-version`.
+## Run it
 
 ```bash
-bundle install
-bundle exec jekyll serve
+brew install hugo
 ```
-
-Check links, images and markup after a build:
 
 ```bash
-JEKYLL_ENV=production bundle exec jekyll build && bundle exec ruby Rakefile
+hugo server -D
 ```
 
-If the build stops on an "Invalid US-ASCII character" error, set `LANG=en_US.UTF-8` first.
+Open http://localhost:1313. `-D` also shows drafts.
 
-## Add content
+## Add an app
 
-- **Blog post:** add `_posts/YYYY-MM-DD-name.markdown` with `category: blog`. The address is `/name/`.
-- **App:** the same, with `category: project`, `projects: true` and `hidden: true` (keeps it off the Blog page). Set `icon` to a 320 px WebP for the site, and `image` to a PNG for link previews.
-- **Privacy or support page:** copy `clock-privacy.md` or `clock-support.md` and change the `permalink`.
-- **Colors:** `_sass/base/variables.sass`, light and dark.
-- **Icons:** `_includes/icon.html`.
+```bash
+hugo new content apps/my-app
+```
 
-There is no code highlighting theme, as no post has code yet.
+This makes `content/apps/my-app/index.md`; the page address will be `/my-app/`.
 
-Based on the [Indigo theme](https://github.com/sergiokopplin/indigo) by Sérgio Kopplin.
+1. Fill in the settings at the top. Categories and platforms must be on the lists in `hugo.toml`.
+2. Add `icon.png` (at least 512 × 512) and `screenshot-1.webp`, `screenshot-2.webp` and so on to the same folder. Hugo makes the smaller sizes and the link preview.
+3. Remove `draft: true`.
+
+`app_store` is the number in the App Store link. With it the page shows the download button, QR code and iPhone banner; without it, "Soon".
+
+A privacy page goes in `content/legal/my-app-privacy.md` with `url: /my-app/privacy/`, a support page in `my-app-support.md`. The app page links to them by itself.
+
+## Add a post
+
+```bash
+hugo new content blog/2027/my-post
+```
+
+The address will be `/my-post/`. Add `cover.jpg` for the link preview. List app folder names under `apps:` to link the post and those apps.
+
+## Home
+
+`content/_index.md` holds the large app at the top, the About text and skills. `featured: 1` to `6` in an app's settings puts it in Featured apps.
+
+Categories, filters and counts appear once there are 30 apps or 30 posts (`showFiltersFrom` in `hugo.toml`).
+
+## Check
+
+```bash
+hugo && python3 scripts/check.py public
+```
+
+The same check runs before every publish. A problem stops it, and the live site stays as it was.
+
+## Publish
+
+Pushing to `main` publishes. Settings > Pages > Source must be "GitHub Actions".
+
+## Custom domain
+
+1. Add the DNS record: for a subdomain, a `CNAME` pointing to `mjn2max.github.io`.
+2. Enter the domain in Settings > Pages, and turn on Enforce HTTPS when it becomes available.
+3. Run the Publish workflow again from the Actions tab.
+
+Nothing changes in the code. GitHub then redirects every `mjn2max.github.io` address to the same page on the domain.

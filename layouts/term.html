@@ -1,0 +1,15 @@
+{{ define "main" }}
+{{ $pager := partial "pager.html" . }}
+{{ $apps := ne .Data.Plural "tags" }}
+<h1>{{ .Title }}</h1>
+{{ if $apps }}
+{{ if partialCached "large.html" . }}{{ $all := site.GetPage "/apps" }}
+{{ partial "chips.html" (dict "page" . "all" $all "taxonomy" "categories" "max" 20 "label" "Categories") }}
+{{ partial "chips.html" (dict "page" . "all" false "taxonomy" "platforms" "max" 10 "label" "Platforms") }}{{ end }}
+<div class="grid" data-list>{{ range $pager.Pages }}{{ partial "app-row.html" . }}{{ end }}</div>
+{{ else }}
+<ul class="posts" data-list>{{ range $pager.Pages }}{{ partial "post-row.html" (dict "page" . "format" "Jan 2, 2006") }}{{ end }}</ul>
+<p class="all-topics"><a href="/tags/">All topics</a></p>
+{{ end }}
+{{ partial "more.html" $pager }}
+{{ end }}

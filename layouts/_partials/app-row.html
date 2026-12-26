@@ -1,0 +1,4 @@
+<div class="row">
+  <a href="{{ .RelPermalink }}">{{ partial "icon.html" (dict "app" . "size" 58) }}<span><b>{{ .Title }}</b><small>{{ .Description }}</small></span></a>
+  {{ with partial "store-url.html" . }}<a class="get" href="{{ . }}" aria-label="Get {{ $.Title }} on the App Store">Get</a>{{ else }}<span class="soon">Soon</span>{{ end }}
+</div>

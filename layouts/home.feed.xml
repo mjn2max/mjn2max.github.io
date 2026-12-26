@@ -1,0 +1,23 @@
+{{- /* Entry ids keep the original address, so readers don't show old posts as new if the domain changes. */ -}}
+{{- $items := first 20 (where site.RegularPages "Section" "in" (slice "apps" "blog")).ByDate.Reverse -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>{{ site.Title }}</title>
+  <subtitle>{{ site.Params.description }}</subtitle>
+  <link href="{{ "feed.xml" | absURL }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ site.Home.Permalink }}" rel="alternate" type="text/html"/>
+  <updated>{{ with index $items 0 }}{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}{{ end }}</updated>
+  <id>https://mjn2max.github.io/feed.xml</id>
+  {{ range $items }}
+  <entry>
+    <title>{{ .Title }}</title>
+    <link href="{{ .Permalink }}" rel="alternate" type="text/html"/>
+    <published>{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}</published>
+    <updated>{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}</updated>
+    <id>https://mjn2max.github.io{{ strings.TrimSuffix "/" .RelPermalink }}</id>
+    <author><name>{{ site.Title }}</name></author>
+    <summary>{{ .Description }}</summary>
+    <content type="html" xml:base="{{ .Permalink }}">{{ .Content | replaceRE `(src|srcset)="/` (printf `$1="%s` (absURL "")) | html }}</content>
+  </entry>
+  {{ end }}
+</feed>

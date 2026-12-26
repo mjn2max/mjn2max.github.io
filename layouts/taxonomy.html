@@ -1,0 +1,4 @@
+{{ define "main" }}
+<h1>{{ if eq .Data.Plural "tags" }}Topics{{ else }}{{ .Title }}{{ end }}</h1>
+<ul class="tiles">{{ range .Data.Terms.Alphabetical }}<li id="{{ .Page.Title | urlize }}"><a href="{{ .Page.RelPermalink }}"><span>{{ .Page.Title }}</span><span>{{ .Count }}</span></a></li>{{ end }}</ul>
+{{ end }}

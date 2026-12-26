@@ -1,0 +1,7 @@
+{{- /* Links to filtered lists. dict "page" . "all" section "taxonomy" name "names" (optional order) "max" */ -}}
+{{- $terms := index site.Taxonomies .taxonomy -}}
+{{- $page := .page -}}
+<nav class="chips" aria-label="{{ .label }}">
+  {{ with .all }}<a href="{{ .RelPermalink }}"{{ if eq $page .Page }} aria-current="page"{{ end }}>All {{ lang.FormatNumber 0 (len .RegularPagesRecursive) }}</a>{{ end }}
+  {{ range first .max $terms.ByCount }}<a href="{{ .Page.RelPermalink }}"{{ if eq $page .Page }} aria-current="page"{{ end }}>{{ .Page.Title }} {{ .Count }}</a>{{ end }}
+</nav>

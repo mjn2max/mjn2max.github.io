@@ -1,0 +1,16 @@
+{{- /* Link preview: a card with icon, name and tagline for apps, the cover for posts. */ -}}
+{{- $out := false -}}
+{{- if .IsPage -}}
+  {{- if eq .Section "apps" -}}
+    {{- with .Resources.GetMatch "icon.*" -}}
+      {{- $icon := .Resize "300x300 png" -}}
+      {{- $out = resources.Get "images/card.png" | images.Filter
+        (images.Overlay $icon 100 165)
+        (images.Text $.Title (dict "x" 470 "y" 215 "size" 68 "color" "#17171a"))
+        (images.Text $.Description (dict "x" 470 "y" 325 "size" 38 "color" "#6a6a72" "linespacing" 12)) -}}
+    {{- end -}}
+  {{- else -}}
+    {{- with .Resources.GetMatch "cover.*" }}{{ $out = .Resize "1200x jpg" }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}
