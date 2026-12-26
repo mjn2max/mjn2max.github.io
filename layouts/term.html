@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $pager := partial "pager.html" . }}
 {{ $apps := ne .Data.Plural "tags" }}
-<h1>{{ .Title }}</h1>
+<h1>{{ (partial "meta.html" .).title }}</h1>
 {{ if $apps }}
 {{ if partialCached "large.html" . }}{{ $all := site.GetPage "/apps" }}
 {{ partial "chips.html" (dict "page" . "all" $all "taxonomy" "categories" "max" 20 "label" "Categories") }}

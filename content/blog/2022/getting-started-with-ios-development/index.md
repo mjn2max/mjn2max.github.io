@@ -27,13 +27,13 @@ iOS is Apple's mobile operating system that runs on iPhones. With the increasing
 
 ---
 
-### Summary
+## Summary
 
 Getting started with iOS development can seem daunting, but with the right resources and a bit of patience, you can quickly become an iOS developer. Start with these steps, and soon you'll be on your way to creating your own iOS apps!
 
 ---
 
-#### Useful resources:
+### Useful resources:
 
 1. <a href="https://apps.apple.com/us/app/apple-developer/id640199958" target="_blank">Apple Developer</a>: available on macOS and iOS. Resources for developer stories, news, and educational information — and the best place to experience WWDC.
 

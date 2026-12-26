@@ -8,15 +8,18 @@ app_store: "6738300000" # the number in the App Store link; empty shows "Soon"
 google_play: soon
 price: Free
 featured: 1 # position on Home
+updates:
+  - version: "2.0"
+    notes: "A big update with a brand-new look: barcodes, scanning from photos, one-tap actions, link safety warnings, more kinds of codes to create, and history with bookmarks and search."
 resources:
   - src: screenshot-1.webp
-    title: "Lite QR screenshot 1"
+    title: "Scanning a QR code with the camera"
   - src: screenshot-2.webp
-    title: "Lite QR screenshot 2"
+    title: "Creating a QR code from typed text"
   - src: screenshot-3.webp
-    title: "Lite QR screenshot 3"
+    title: "History of created codes"
   - src: screenshot-4.webp
-    title: "Lite QR screenshot 4"
+    title: "Confirming before clearing the list"
 ---
 
 ## Scan, Generate, and Share with Ease – Meet Lite QR!
@@ -25,14 +28,16 @@ Lite QR is the fast, simple, and lightweight app for all your QR code needs. Whe
 
 ## Why Choose Lite QR?
 
-- Instant QR Code Scanning: Quickly scan any QR code with lightning-fast recognition.
-- Custom QR Code Generator: Create QR codes for links, text, emails, Wi-Fi, and more.
-- History & Favorites: Keep track of scanned codes and save your favorites for quick access.
-- Safe and Secure: No unnecessary permissions. Your data stays private.
-- Lightweight Design: Small in size, big on functionality – Lite QR won’t take up valuable storage.
+- Scan QR Codes and Barcodes: Read QR codes and common barcodes, with flashlight and zoom for the hard ones.
+- Scan from Photos: Read codes in your screenshots and saved images.
+- One-Tap Actions: Open links, join Wi-Fi, call, text, email, add contacts, or open places in Maps.
+- Link Safety Warnings: Get a warning before you open a link that looks risky.
+- Create Your Own: Make codes for links, text, Wi-Fi, contacts, email, phone numbers, and messages.
+- History & Bookmarks: Find past scans with search, and bookmark the ones you use most.
+- Private: No accounts, ads or tracking. Your scans and codes stay on your device.
 
 ## Perfect For:
 
 - No clutter, no ads – just a sleek, efficient experience.
 - Perfect for personal and professional use.
-- Works offline for generating QR codes anytime, anywhere.
+- Works offline, anytime, anywhere.

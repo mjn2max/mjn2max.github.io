@@ -1,6 +1,7 @@
 {{ define "head" }}
 {{ with .Params.app_store }}<meta name="apple-itunes-app" content="app-id={{ . }}">{{ end }}
-{{ $data := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "name" .Title "description" .Description "url" .Permalink "operatingSystem" (delimit .Params.platforms ", ") "applicationCategory" (delimit .Params.categories ", ") "author" (dict "@type" "Person" "name" site.Title) }}
+{{ $systems := slice }}{{ range .Params.platforms }}{{ $systems = $systems | append (index site.Params.systems . | default .) }}{{ end }}
+{{ $data := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "name" .Title "description" .Description "url" .Permalink "operatingSystem" (delimit $systems ", ") "applicationCategory" (delimit .Params.categories ", ") "author" (dict "@type" "Person" "name" site.Title) }}
 {{ with .Params.app_store }}{{ $data = merge $data (dict "downloadUrl" (partial "store-url.html" $)) }}{{ end }}
 {{ if eq .Params.price "Free" }}{{ $data = merge $data (dict "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD")) }}{{ end }}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>

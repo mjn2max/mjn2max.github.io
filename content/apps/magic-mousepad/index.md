@@ -10,13 +10,13 @@ price: Free
 featured: 3 # position on Home
 resources:
   - src: screenshot-1.webp
-    title: "Magic Mousepad screenshot 1"
+    title: "Choosing a 30-second timer"
   - src: screenshot-2.webp
-    title: "Magic Mousepad screenshot 2"
+    title: "Choosing a timer of 2 minutes 45 seconds"
   - src: screenshot-3.webp
-    title: "Magic Mousepad screenshot 3"
+    title: "Countdown to the next vibration"
   - src: screenshot-4.webp
-    title: "Magic Mousepad screenshot 4"
+    title: "Phone vibrating to move the mouse"
 ---
 
 ## Magic Mousepad: Enhance Productivity & Automation

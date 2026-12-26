@@ -9,13 +9,13 @@ google_play: soon
 featured: 6 # position on Home
 resources:
   - src: screenshot-1.webp
-    title: "Fandom Đóm screenshot 1"
+    title: "Glowing firefly on a black screen"
   - src: screenshot-2.webp
-    title: "Fandom Đóm screenshot 2"
+    title: "Flashlight, screen light and speed controls"
   - src: screenshot-3.webp
-    title: "Fandom Đóm screenshot 3"
+    title: "Screen glowing yellow like a firefly"
   - src: screenshot-4.webp
-    title: "Fandom Đóm screenshot 4"
+    title: "Phone flashlight shining at a concert"
 ---
 
 ## Fandom Đóm: Light Up the Moment with Heartbeat & Glow

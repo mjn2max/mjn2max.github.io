@@ -51,15 +51,15 @@ async function search() {
   const score = (x) => (x.title.startsWith(query) ? 0 : x.title.includes(query) ? 1 : words.every((w) => x.title.includes(w)) ? 2 : 3);
   const found = items.filter((x) => words.every((w) => x.all.includes(w)))
     .map((x) => [score(x), x]).sort((a, b) => a[0] - b[0]).map((p) => p[1]);
-  const group = (name, list, max) => {
+  const group = (name, list, max = 30) => {
     if (!list.length) return [];
     const h = document.createElement("h2");
-    h.textContent = name;
+    h.textContent = list.length > max ? `${name}: first ${max} of ${list.length}` : name;
     const ul = document.createElement("ul");
     ul.append(...list.slice(0, max).map(row));
     return [h, ul];
   };
-  results.replaceChildren(...group("Apps", found.filter((x) => x.a), 8), ...group("Posts", found.filter((x) => !x.a), 8));
+  results.replaceChildren(...group("Apps", found.filter((x) => x.a)), ...group("Posts", found.filter((x) => !x.a)));
   status.textContent = found.length ? `${found.length} ${found.length === 1 ? "result" : "results"}` : "Nothing found. Try another word.";
 }
 

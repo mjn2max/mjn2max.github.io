@@ -10,13 +10,13 @@ price: Free
 featured: 4 # position on Home
 resources:
   - src: screenshot-1.webp
-    title: "Tally Counter Click screenshot 1"
+    title: "Counter showing 3 above a large count button"
   - src: screenshot-2.webp
-    title: "Tally Counter Click screenshot 2"
+    title: "List of saved counts with their times"
   - src: screenshot-3.webp
-    title: "Tally Counter Click screenshot 3"
+    title: "Confirming before clearing saved counts"
   - src: screenshot-4.webp
-    title: "Tally Counter Click screenshot 4"
+    title: "Confirming before resetting the counter"
 ---
 
 ## Track Anything, Anytime!

@@ -1,6 +1,7 @@
-{{- $title := printf "%s | %s" .Title site.Title -}}
+{{- $meta := partial "meta.html" . -}}
+{{- $title := printf "%s | %s" $meta.title site.Title -}}
 {{- if .IsHome }}{{ $title = printf "%s | %s" site.Title site.Params.tagline }}{{ end -}}
-{{- $desc := .Description | default site.Params.description -}}
+{{- $desc := $meta.description -}}
 {{- $url := .Permalink -}}
 {{- if in (slice "section" "term") .Kind }}{{ $url = (partial "pager.html" .).URL | absURL }}{{ end -}}
 <meta charset="utf-8">
@@ -10,7 +11,7 @@
 <meta name="description" content="{{ $desc }}">
 {{ if ne .Kind "404" }}<link rel="canonical" href="{{ $url }}">{{ end }}
 <meta property="og:site_name" content="{{ site.Title }}">
-<meta property="og:title" content="{{ if .IsHome }}{{ $title }}{{ else }}{{ .Title }}{{ end }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ $title }}{{ else }}{{ $meta.title }}{{ end }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ $url }}">
 <meta property="og:type" content="{{ if eq .Section "blog" }}{{ cond .IsPage "article" "website" }}{{ else }}website{{ end }}">

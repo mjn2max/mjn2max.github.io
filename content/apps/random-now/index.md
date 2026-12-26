@@ -9,13 +9,13 @@ google_play: soon
 price: Free
 resources:
   - src: screenshot-1.webp
-    title: "Random Now screenshot 1"
+    title: "Random number between 1 and 100"
   - src: screenshot-2.webp
-    title: "Random Now screenshot 2"
+    title: "Random text made of letters and numbers"
   - src: screenshot-3.webp
-    title: "Random Now screenshot 3"
+    title: "Random color with its HEX code"
   - src: screenshot-4.webp
-    title: "Random Now screenshot 4"
+    title: "Random date and time"
 ---
 
 ## Unlock the Power of Randomness with Random Now!

@@ -2,7 +2,7 @@
 """Checks a built site: python3 scripts/check.py public
 
 Finds broken internal links, missing anchors, files and image sizes,
-duplicate ids, and old addresses that stopped working.
+duplicate ids and titles, and old addresses that stopped working.
 """
 import json
 import re
@@ -47,14 +47,13 @@ problems = []
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.ids, self.links, self.title, self.h1 = [], [], False, 0
+        self.ids, self.links, self.h1 = [], [], 0
         self.redirect = False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if "id" in a:
             self.ids.append(a["id"])
-        self.title |= tag == "title"
         self.h1 += tag == "h1"
         if tag == "meta" and a.get("http-equiv") == "refresh":
             self.redirect = True
@@ -77,15 +76,20 @@ def target(path):
     return file / "index.html" if path.endswith("/") else file
 
 
-pages = {}
+pages, titles = {}, {}
 for file in root.rglob("*.html"):
     page = pages[file] = Page()
     page.feed(file.read_text(encoding="utf-8"))
 
 for file, page in pages.items():
     name = "/" + str(file.relative_to(root))
-    if not page.title:
+    title = re.search(r"<title>(.+?)</title>", file.read_text(encoding="utf-8"))
+    if not title:
         problems.append(f"{name}: no title")
+    elif not page.redirect and "/page/" not in name:
+        first = titles.setdefault(title[1], name)
+        if first != name:
+            problems.append(f"{name}: same title as {first}")
     if not page.redirect and not page.h1:
         problems.append(f"{name}: no main heading")
     for i in {i for i in page.ids if page.ids.count(i) > 1}:

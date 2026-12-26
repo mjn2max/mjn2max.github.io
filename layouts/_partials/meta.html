@@ -1,0 +1,19 @@
+{{- /* Name and description of a page, for the head and the heading. */ -}}
+{{- $title := .Title -}}
+{{- $desc := .Description -}}
+{{- if eq .Kind "term" -}}
+  {{- $kind := .Data.Plural -}}
+  {{- if eq $kind "tags" -}}
+    {{- $title = printf "Posts about %s" .Title -}}
+    {{- $desc = $desc | default (printf "Blog posts about %s by %s" .Title site.Title) -}}
+  {{- else -}}
+    {{- $title = printf "%s apps" .Title -}}
+    {{- $desc = $desc | default (printf "%s apps made by %s" .Title site.Title) -}}
+  {{- end -}}
+{{- else if eq .Kind "taxonomy" -}}
+  {{- $title = index (dict "tags" "Topics" "categories" "App categories" "platforms" "App platforms") .Data.Plural -}}
+  {{- $desc = $desc | default (index (dict "tags" "All blog topics" "categories" "Apps by category" "platforms" "Apps by device") .Data.Plural) -}}
+{{- else if eq .Kind "404" -}}
+  {{- $title = "Page not found" -}}
+{{- end -}}
+{{- return dict "title" $title "description" ($desc | default site.Params.description) -}}
