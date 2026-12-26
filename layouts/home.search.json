@@ -1,0 +1,13 @@
+{{- $items := slice -}}
+{{- range (where site.RegularPages "Section" "in" (slice "apps" "blog")).ByDate.Reverse -}}
+  {{- $item := dict "t" .Title "u" .RelPermalink "d" .Description -}}
+  {{- if eq .Section "apps" -}}
+    {{- $item = merge $item (dict "a" 1 "k" (delimit (union .Params.categories .Params.platforms) " ")) -}}
+    {{- with .Resources.GetMatch "icon.*" }}{{ $item = merge $item (dict "i" (.Resize "128x128 webp q88").RelPermalink) }}{{ end -}}
+    {{- with .Params.icon_background }}{{ $item = merge $item (dict "b" .) }}{{ end -}}
+  {{- else -}}
+    {{- $item = merge $item (dict "k" (delimit (.Params.tags | default slice) " ") "y" (.Date.Format "Jan 2, 2006")) -}}
+  {{- end -}}
+  {{- $items = $items | append $item -}}
+{{- end -}}
+{{- $items | jsonify -}}

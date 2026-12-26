@@ -1,0 +1,25 @@
+{{ define "head" }}
+{{ $data := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "description" .Description "url" .Permalink "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "author" (dict "@type" "Person" "name" site.Title) }}
+{{ with partial "share-image.html" . }}{{ $data = merge $data (dict "image" .Permalink) }}{{ end }}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{ end }}
+{{ define "main" }}
+<article class="post">
+  <header>
+    <h1>{{ .Title }}</h1>
+    <p><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time> · {{ .ReadingTime }} min read</p>
+  </header>
+  <div class="prose">{{ .Content }}</div>
+  {{ with .GetTerms "tags" }}<p class="tags">{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>{{ end }}
+  {{ range .Params.apps }}{{ with site.GetPage (printf "/apps/%s" .) }}{{ partial "app-row.html" . }}{{ else }}{{ errorf "%s: app %q not found" $.Path . }}{{ end }}{{ end }}
+  <footer class="author">
+    {{ $me := (resources.Get "images/profile.webp").Resize "112x webp" }}
+    <img src="{{ $me.RelPermalink }}" alt="" width="56" height="56" loading="lazy">
+    <p><b>{{ site.Title }}</b><small>{{ site.Params.tagline }}</small></p>
+    <p class="links"><a href="https://twitter.com/intent/tweet?{{ querify "text" (printf "%s by @%s" .Title site.Params.twitter) "url" .Permalink }}" target="_blank" rel="noopener">Post</a><a href="https://www.facebook.com/sharer/sharer.php?{{ querify "u" .Permalink }}" target="_blank" rel="noopener">Share<span class="visually-hidden"> on Facebook</span></a></p>
+  </footer>
+</article>
+{{ with first 3 ((where site.RegularPages "Section" "blog").Related .) }}
+<section class="post"><h2>Related posts</h2><ul class="posts">{{ range . }}{{ partial "post-row.html" (dict "page" . "format" "Jan 2, 2006") }}{{ end }}</ul></section>
+{{ end }}
+{{ end }}

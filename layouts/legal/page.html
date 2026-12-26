@@ -1,0 +1,7 @@
+{{ define "main" }}
+<article class="post">
+  <header><h1>{{ .Title }}</h1></header>
+  <div class="prose">{{ .Content }}</div>
+  {{ with site.GetPage (printf "/apps/%s" (replaceRE `-(privacy|support)$` "" .File.ContentBaseName)) }}<p class="back"><a href="{{ .RelPermalink }}">About {{ .Title }}</a></p>{{ end }}
+</article>
+{{ end }}

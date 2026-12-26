@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ .Title }} | {{ site.Title }}</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ site.Home.Permalink }}">
+<meta http-equiv="refresh" content="0; url={{ .Params.to }}">
+</head>
+<body><a href="{{ .Params.to }}">{{ .Title }}</a></body>
+</html>

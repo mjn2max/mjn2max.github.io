@@ -1,0 +1,83 @@
+# The live address. When GitHub publishes the site it uses the address from
+# Settings > Pages instead, so a custom domain needs no change here.
+baseURL = "https://mjn2max.github.io/"
+title = "Huy D."
+locale = "en"
+timeZone = "UTC"
+capitalizeListTitles = false
+enableRobotsTXT = true
+disableKinds = ["rss"]
+
+[params]
+tagline = "iOS Developer"
+description = "Huy D. is an iOS developer. Apps for iPhone and Android, plus notes on iOS development and working well as a developer."
+email = "appstore@codepassion.dev"
+github = "mjn2max"
+twitter = "mjn2max"
+analytics = "G-4K1PK90RC1"
+# Categories, filters and counts appear once there are this many apps or posts.
+showFiltersFrom = 30
+# The only categories an app may use. A typo stops the build.
+appCategories = ["Productivity", "Utilities", "Lifestyle", "Health", "Education", "Photo and video", "Finance", "Games", "Travel", "Developer tools"]
+appPlatforms = ["iPhone", "iPad", "Mac", "Vision Pro", "Apple Watch", "Apple TV", "Android"]
+
+[pagination]
+pagerSize = 60
+
+[taxonomies]
+category = "categories"
+platform = "platforms"
+tag = "tags"
+
+# Apps and posts live at /name/, whatever folder they are in.
+[permalinks.page]
+apps = "/:contentbasename/"
+blog = "/:contentbasename/"
+
+# Publish only the resized images, not the originals.
+[cascade.build]
+publishResources = false
+
+[markup.goldmark.renderer]
+unsafe = true # posts and policies contain a little HTML
+
+[imaging.webp]
+quality = 82
+[imaging.jpeg]
+quality = 82
+
+[related]
+includeNewer = true
+threshold = 1
+toLower = true
+[[related.indices]]
+name = "categories"
+weight = 100
+[[related.indices]]
+name = "tags"
+weight = 100
+[[related.indices]]
+name = "platforms"
+weight = 10
+
+[mediaTypes."application/atom+xml"]
+suffixes = ["xml"]
+
+[outputFormats.feed]
+mediaType = "application/atom+xml"
+baseName = "feed"
+[outputFormats.search]
+mediaType = "application/json"
+baseName = "search"
+isPlainText = true
+notAlternative = true
+
+[outputs]
+home = ["html", "feed", "search"]
+section = ["html"]
+taxonomy = ["html"]
+term = ["html"]
+
+[caches.images]
+dir = ":cacheDir/images"
+maxAge = "2160h"

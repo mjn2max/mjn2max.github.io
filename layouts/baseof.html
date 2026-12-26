@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ partial "head.html" . }}
+{{ block "head" . }}{{ end }}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{{ partial "nav.html" . }}
+<main id="main">
+{{ block "main" . }}{{ end }}
+</main>
+<footer>© {{ now.Year }} {{ site.Title }}</footer>
+{{ partial "search.html" . }}
+</body>
+</html>

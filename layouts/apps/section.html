@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ $pager := partial "pager.html" . }}
+<h1>{{ .Title }}</h1>
+{{ if partialCached "large.html" . }}
+{{ partial "chips.html" (dict "page" . "all" . "taxonomy" "categories" "max" 20 "label" "Categories") }}
+{{ partial "chips.html" (dict "page" . "all" false "taxonomy" "platforms" "max" 10 "label" "Platforms") }}
+{{ end }}
+<div class="grid" data-list>{{ range $pager.Pages }}{{ partial "app-row.html" . }}{{ end }}</div>
+{{ partial "more.html" $pager }}
+{{ end }}

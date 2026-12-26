@@ -1,4 +1,0 @@
-User-agent: *
-Disallow:
-
-Sitemap: https://mjn2max.github.io/sitemap.xml

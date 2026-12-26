@@ -1,0 +1,50 @@
+{{ define "main" }}
+{{ $apps := where site.RegularPages "Section" "apps" }}
+{{ $posts := where site.RegularPages "Section" "blog" }}
+{{ $large := partialCached "large.html" . }}
+{{ $hero := .Params.hero }}
+<h1 class="visually-hidden">{{ site.Title }}, {{ site.Params.tagline }}</h1>
+{{ with site.GetPage (printf "/apps/%s" $hero.app) }}
+<section class="hero" aria-label="{{ .Title }}">
+  <div>
+    {{ partial "icon.html" (dict "app" . "size" 64 "eager" true) }}
+    <h2>{{ $hero.headline }}</h2>
+    <p>{{ $hero.text }}</p>
+    <p class="actions">{{ with partial "store-url.html" . }}<a class="button" href="{{ . }}">Get on the App Store</a>{{ end }}<a href="{{ .RelPermalink }}">See more<span class="visually-hidden"> about {{ .Title }}</span></a></p>
+  </div>
+  <div class="shots">
+    {{ range first 2 (.Resources.Match "screenshot-*") }}{{ $img := .Resize "376x webp" }}<img src="{{ $img.RelPermalink }}" alt="{{ .Title }}" width="188" height="{{ div (mul 188 $img.Height) $img.Width }}">{{ end }}
+  </div>
+</section>
+{{ else }}{{ errorf "content/_index.md: hero app %q not found" $hero.app }}{{ end }}
+
+<section>
+  <div class="head"><h2>Featured apps</h2><a href="/apps/">All {{ if $large }}{{ lang.FormatNumber 0 (len $apps) }}<span class="visually-hidden"> apps</span>{{ else }}apps{{ end }} →</a></div>
+  <div class="grid">{{ range first 6 (sort (where $apps "Params.featured" "gt" 0) "Params.featured") }}{{ partial "app-row.html" . }}{{ end }}</div>
+</section>
+
+{{ if $large }}
+<section>
+  <h2>Browse by category</h2>
+  <ul class="tiles">{{ range site.Taxonomies.categories.ByCount }}<li><a href="{{ .Page.RelPermalink }}"><span>{{ .Page.Title }}</span><span>{{ .Count }}</span></a></li>{{ end }}</ul>
+</section>
+{{ end }}
+
+<section>
+  <div class="head"><h2>Latest posts</h2><a href="/blog/">All {{ if $large }}{{ lang.FormatNumber 0 (len $posts) }}<span class="visually-hidden"> posts</span>{{ else }}posts{{ end }} →</a></div>
+  <ul class="posts">{{ range first 5 $posts.ByDate.Reverse }}{{ partial "post-row.html" (dict "page" . "format" "Jan 2, 2006") }}{{ end }}</ul>
+</section>
+
+<section id="about">
+  <h2>About me</h2>
+  <div class="about">
+    {{ $me := (resources.Get "images/profile.webp").Resize "168x webp" }}
+    <img src="{{ $me.RelPermalink }}" alt="" width="84" height="84" loading="lazy">
+    <div>
+      {{ .Content }}
+      <p class="links"><a href="https://github.com/{{ site.Params.github }}">GitHub</a><a href="mailto:{{ site.Params.email }}">Email</a><a href="/feed.xml">Feed</a></p>
+      <details><summary>Skills</summary><ul>{{ range .Params.skills }}<li>{{ . }}</li>{{ end }}</ul></details>
+    </div>
+  </div>
+</section>
+{{ end }}

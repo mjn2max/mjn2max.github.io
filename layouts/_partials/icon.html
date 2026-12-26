@@ -1,0 +1,9 @@
+{{- /* App icon. dict "app" page "size" shown-size-in-pixels */ -}}
+{{- $size := .size -}}
+{{- with .app.Resources.GetMatch "icon.*" -}}
+  {{- $px := cond (gt $size 64) 208 128 -}}
+  {{- $img := .Resize (printf "%dx%d webp q88" $px $px) -}}
+  <img class="icon" src="{{ $img.RelPermalink }}" alt="" width="{{ $size }}" height="{{ $size }}"{{ with $.app.Params.icon_background }} style="background:{{ . | safeCSS }}"{{ end }}{{ if not $.eager }} loading="lazy"{{ end }}>
+{{- else -}}
+  <span class="icon letter" style="width:{{ $size }}px;height:{{ $size }}px" aria-hidden="true">{{ substr .app.Title 0 1 }}</span>
+{{- end -}}

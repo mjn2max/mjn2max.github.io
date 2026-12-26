@@ -1,0 +1,12 @@
+{{- $large := partialCached "large.html" . -}}
+<header class="nav">
+  <a class="name" href="/">{{ site.Title }}</a>
+  <button class="find" type="button" data-search aria-label="Search" aria-keyshortcuts="Meta+K Control+K" hidden>
+    {{ partial "icon-search.html" . }}<span>{{ if $large }}Search {{ lang.FormatNumber 0 (len (where site.RegularPages "Section" "apps")) }} apps and {{ lang.FormatNumber 0 (len (where site.RegularPages "Section" "blog")) }} posts{{ else }}Search{{ end }}</span><kbd>⌘K</kbd>
+  </button>
+  <nav aria-label="Main">
+    <a href="/apps/"{{ if eq .Section "apps" }} aria-current="{{ cond .IsPage "true" "page" }}"{{ end }}>Apps</a>
+    <a href="/blog/"{{ if eq .Section "blog" }} aria-current="{{ cond .IsPage "true" "page" }}"{{ end }}>Blog</a>
+    <a href="/#about">About</a>
+  </nav>
+</header>
