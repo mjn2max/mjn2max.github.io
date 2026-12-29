@@ -51,7 +51,7 @@
 <section>
   <div class="head"><h2>Open source</h2><a href="https://github.com/{{ site.Params.github }}">GitHub →</a></div>
   <ul class="oss">
-    {{ range . }}<li><a href="{{ .url }}"><span class="oss-head"><b>{{ .name }}</b><small class="oss-meta">{{ .meta }}</small></span><span class="oss-desc">{{ .description }}</span></a></li>{{ end }}
+    {{ range . }}<li><a href="{{ .url }}"><b>{{ .name }}</b><span class="oss-desc">{{ .description }}</span></a></li>{{ end }}
   </ul>
 </section>
 {{ end }}
