@@ -2,6 +2,14 @@
 {{ $avatar := (resources.Get "images/profile.webp").Resize "400x webp" }}
 {{ $me := dict "@type" "Person" "name" site.Title "url" .Permalink "image" $avatar.Permalink "jobTitle" site.Params.tagline "sameAs" (slice (printf "https://github.com/%s" site.Params.github) (printf "https://twitter.com/%s" site.Params.twitter) "https://codepassion.dev/") }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" .Permalink "description" site.Params.description "author" $me | jsonify | safeJS }}</script>
+{{ with site.GetPage (printf "/apps/%s" .Params.hero.app) }}
+  {{- $portrait := slice -}}
+  {{- range .Resources.Match "screenshot-*" }}{{ if gt .Height .Width }}{{ $portrait = $portrait | append . }}{{ end }}{{ end -}}
+  {{- with index $portrait 0 -}}
+    {{- $s := .Resize "280x webp" }}{{ $l := .Resize "376x webp" -}}
+<link rel="preload" as="image" href="{{ $l.RelPermalink }}" imagesrcset="{{ $s.RelPermalink }} 280w, {{ $l.RelPermalink }} 376w" imagesizes="(max-width: 700px) 140px, 188px" fetchpriority="high">
+  {{- end -}}
+{{ end }}
 {{ end }}
 {{ define "main" }}
 {{ $apps := where site.RegularPages "Section" "apps" }}
@@ -37,15 +45,20 @@
 </section>
 {{ end }}
 
+{{ with .Params.opensource }}
 <section>
-  <div class="head"><h2>Latest posts</h2><a href="/blog/">All {{ if $large }}{{ lang.FormatNumber 0 (len $posts) }}<span class="visually-hidden"> posts</span>{{ else }}posts{{ end }} →</a></div>
-  <ul class="posts">{{ range first 5 $posts.ByDate.Reverse }}{{ partial "post-row.html" (dict "page" . "format" "Jan 2, 2006") }}{{ end }}</ul>
+  <div class="head"><h2>Open source</h2><a href="https://github.com/{{ site.Params.github }}">GitHub →</a></div>
+  <ul class="oss">
+    {{ range . }}<li><a href="{{ .url }}"><span class="oss-head"><b>{{ .name }}</b><small class="oss-meta">{{ .meta }}</small></span><span class="oss-desc">{{ .description }}</span></a></li>{{ end }}
+  </ul>
 </section>
+{{ end }}
 
-<section id="about" aria-labelledby="about-title">
+<section id="about" class="lazy-section" aria-labelledby="about-title">
   <div class="about">
-    {{ $me := (resources.Get "images/profile.webp").Resize "400x webp" }}
-    <img src="{{ $me.RelPermalink }}" alt="Portrait of {{ site.Title }}" width="200" height="200" loading="lazy">
+    {{ $meS := (resources.Get "images/profile.webp").Resize "224x webp" }}
+    {{ $meL := (resources.Get "images/profile.webp").Resize "400x webp" }}
+    <img src="{{ $meL.RelPermalink }}" srcset="{{ $meS.RelPermalink }} 224w, {{ $meL.RelPermalink }} 400w" sizes="(max-width: 700px) 112px, 200px" alt="Portrait of {{ site.Title }}" width="200" height="200" loading="lazy" decoding="async">
     <div>
       <h2 id="about-title">{{ delimit .Params.greeting "<br>" | safeHTML }}</h2>
       {{ .Content }}
@@ -54,5 +67,10 @@
   </div>
   <h3>What I work with</h3>
   <dl class="skills">{{ range .Params.skills }}<div><dt>{{ .name }}</dt><dd>{{ .items }}</dd></div>{{ end }}</dl>
+</section>
+
+<section class="lazy-section">
+  <div class="head"><h2>Latest posts</h2><a href="/blog/">All {{ if $large }}{{ lang.FormatNumber 0 (len $posts) }}<span class="visually-hidden"> posts</span>{{ else }}posts{{ end }} →</a></div>
+  <ul class="posts">{{ range first 5 $posts.ByDate.Reverse }}{{ partial "post-row.html" (dict "page" . "format" "Jan 2, 2006") }}{{ end }}</ul>
 </section>
 {{ end }}

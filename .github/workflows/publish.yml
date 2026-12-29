@@ -46,7 +46,7 @@ jobs:
       - name: Build
         env:
           BASE_URL: ${{ steps.pages.outputs.base_url || 'https://mjn2max.github.io' }}
-        run: hugo --gc --printPathWarnings --panicOnWarning --cacheDir "$RUNNER_TEMP/hugo-cache" --baseURL "$BASE_URL/"
+        run: hugo --gc --minify --printPathWarnings --panicOnWarning --cacheDir "$RUNNER_TEMP/hugo-cache" --baseURL "$BASE_URL/"
       - name: Check links and addresses
         run: python3 scripts/check.py public
       - if: github.event_name != 'pull_request'

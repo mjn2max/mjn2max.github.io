@@ -6,6 +6,15 @@ hero:
 greeting:
   - Hi, I’m Huy.
   - I build apps, games, and AI experiences.
+opensource:
+  - name: HapticEngine
+    description: 4,000 ready-made haptic patterns for iOS and Android, with the same API on both.
+    meta: Swift · Kotlin
+    url: https://github.com/mjn2max/haptic_engine
+  - name: Xcode Tips & Tricks
+    description: Practical Xcode setup steps, simulator CLI shortcuts, and keyboard cheatsheets.
+    meta: Xcode · macOS
+    url: https://github.com/mjn2max/config_xcode
 skills:
   - name: Languages
     items: Swift, Objective-C, Kotlin, Java, C#, C++, Python, JavaScript, SQL, Bash

@@ -102,8 +102,18 @@ kbd { font-family: inherit; font-size: 12px; border: 1px solid var(--line); bord
 .about p:not(.actions) a { text-decoration: underline; text-underline-offset: 2px; }
 #about h3 { font-size: 18px; margin-top: 36px; }
 .skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px 32px; margin-top: 18px; font-size: 15px; }
+.skills > div { border-top: 1px solid var(--line); padding-top: 12px; }
 .skills dt { font-weight: 600; }
 .skills dd { color: var(--muted); margin-top: 2px; }
+.oss { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; margin-top: 18px; }
+.oss a { display: flex; flex-direction: column; gap: 8px; height: 100%; background: var(--card); color: var(--fg); border: 1px solid transparent; border-radius: 16px; padding: 20px 22px; transition: border-color .15s; }
+.oss a:hover { text-decoration: none; border-color: var(--line); }
+.oss a:hover b { text-decoration: underline; }
+.oss-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.oss-head b { font-size: 17px; font-weight: 600; }
+.oss-meta { flex: none; background: var(--pill); color: var(--muted); font-size: 13px; border-radius: 12px; padding: 2px 10px; }
+.oss-desc { color: var(--muted); font-size: 15px; line-height: 1.45; }
+.lazy-section { content-visibility: auto; contain-intrinsic-size: auto 360px; }
 
 /* App page */
 .app { display: flex; align-items: center; gap: 26px; }
@@ -211,7 +221,7 @@ kbd { font-family: inherit; font-size: 12px; border: 1px solid var(--line); bord
   .columns { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .search { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; border: 0; border-radius: 0; }
 }
-@media (min-width: 701px) and (max-width: 940px) { .skills { grid-template-columns: 1fr 1fr; } .about { grid-template-columns: 150px 1fr; gap: 32px; padding: 36px; } }
+@media (min-width: 701px) and (max-width: 940px) { .hero { grid-template-columns: 1.1fr 1fr; } .hero > div:first-child { padding: 32px 20px 32px 32px; } .skills { grid-template-columns: 1fr 1fr; } .about { grid-template-columns: 150px 1fr; gap: 32px; padding: 36px; } }
 /* Links are about 44 px tall to a finger; the negative margin keeps the layout as it is. */
 @media (pointer: coarse) {
   .get { padding: 12px 16px; border-radius: 22px; }
