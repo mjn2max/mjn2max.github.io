@@ -1,0 +1,59 @@
+{{ define "head" }}
+{{ with .Params.app_store }}<meta name="apple-itunes-app" content="app-id={{ . }}">{{ end }}
+{{ $systems := slice }}{{ range .Params.platforms }}{{ $systems = $systems | append (index site.Params.systems . | default .) }}{{ end }}
+{{ $data := dict "@context" "https://schema.org" "@type" "SoftwareApplication" "name" .Title "description" .Description "url" .Permalink "operatingSystem" (delimit $systems ", ") "applicationCategory" (index site.Params.schemaCategories (index .Params.categories 0)) "author" (dict "@type" "Person" "name" site.Title) }}
+{{ with partial "share-image.html" . }}{{ $data = merge $data (dict "image" .Permalink) }}{{ end }}
+{{ with .Params.app_store }}{{ $url := partial "store-url.html" $ }}{{ $data = merge $data (dict "downloadUrl" $url "installUrl" $url) }}{{ end }}
+{{ if eq .Params.price "Free" }}{{ $data = merge $data (dict "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD")) }}{{ end }}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{ end }}
+{{ define "main" }}
+{{ $name := .File.ContentBaseName }}
+{{- /* Mistakes in an app settings block stop the build with a clear message. */ -}}
+{{ range slice "title" "description" "categories" "platforms" }}{{ if not (index $.Params .) }}{{ errorf "%s: %q is missing" $.Path . }}{{ end }}{{ end }}
+{{ range .Params.categories }}{{ if not (in site.Params.appCategories .) }}{{ errorf "%s: category %q is not in hugo.toml" $.Path . }}{{ end }}{{ end }}
+{{ range .Params.platforms }}{{ if not (in site.Params.appPlatforms .) }}{{ errorf "%s: platform %q is not in hugo.toml" $.Path . }}{{ end }}{{ end }}
+{{ if and (not .Draft) (not (.Resources.GetMatch "icon.*")) }}{{ errorf "%s: icon.png is missing" .Path }}{{ end }}
+{{ $store := partial "store-url.html" . }}
+<article>
+  <header class="app">
+    {{ partial "icon.html" (dict "app" . "size" 104 "eager" true) }}
+    <div>
+      <h1>{{ .Title }}</h1>
+      <p>{{ .Description }}</p>
+      {{ if $store }}<a class="button" href="{{ $store }}">Get on the App Store</a>{{ else }}<span class="soon">Coming soon to the App Store</span>{{ end }}
+      {{ with .Params.google_play }}{{ if eq . "soon" }}<span class="soon">Google Play: coming soon</span>{{ else }}<a href="https://play.google.com/store/apps/details?id={{ . }}">Google Play</a>{{ end }}{{ end }}
+    </div>
+    {{ with $store }}{{ with images.QR . (dict "level" "medium" "scale" 4 "targetDir" "qr") }}<figure class="qr"><img src="{{ .RelPermalink }}" alt="QR code for {{ $.Title }} on the App Store" width="104" height="104"><figcaption>Scan to get it</figcaption></figure>{{ end }}{{ end }}
+  </header>
+  {{ $shots := .Resources.Match "screenshot-*" }}
+  {{ $portrait := slice }}{{ $landscape := slice }}
+  {{ range $shots }}{{ if gt .Height .Width }}{{ $portrait = $portrait | append . }}{{ else }}{{ $landscape = $landscape | append . }}{{ end }}{{ end }}
+  {{ with $portrait }}
+  <div class="gallery" role="group" aria-label="Screenshots">
+    {{ range $i, $_ := . }}{{ $s := .Resize "248x webp" }}{{ $l := .Resize "496x webp" }}{{ $f := .Resize (printf "%dx webp" (math.Min .Width 1000 | int)) }}<img src="{{ $l.RelPermalink }}" srcset="{{ $s.RelPermalink }} 248w, {{ $l.RelPermalink }} 496w" sizes="(max-width: 700px) 172px, 236px" data-full="{{ $f.RelPermalink }}" alt="{{ .Title }}" width="{{ $l.Width }}" height="{{ $l.Height }}"{{ if eq $i 0 }} fetchpriority="high"{{ else }} decoding="async"{{ end }}>{{ end }}
+  </div>
+  {{ end }}
+  <div class="columns">
+    <div class="prose">
+      {{ .Content }}
+      {{ range $landscape }}{{ $l := .Resize (printf "%dx webp" (math.Min .Width 1280 | int)) }}<img src="{{ $l.RelPermalink }}" data-full="{{ $l.RelPermalink }}" alt="{{ .Title }}" width="{{ $l.Width }}" height="{{ $l.Height }}" loading="lazy" decoding="async">{{ end }}
+      {{ with .Params.updates }}<h2>What's new</h2>{{ range . }}<h3>{{ .version }}</h3><p>{{ .notes | markdownify }}</p>{{ end }}{{ end }}
+    </div>
+    <dl class="facts">
+      {{ with .Params.price }}<div><dt>Price</dt><dd>{{ . }}</dd></div>{{ end }}
+      <div><dt>Works on</dt><dd>{{ delimit .Params.platforms ", " }}</dd></div>
+      {{ with .Params.requires }}<div><dt>Requires</dt><dd>{{ . }} or later</dd></div>{{ end }}
+      <div><dt>Category</dt><dd>{{ range .GetTerms "categories" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a> {{ end }}</dd></div>
+      {{ with site.GetPage (printf "/legal/%s-privacy" $name) }}<div><dt>Privacy</dt><dd><a href="{{ .RelPermalink }}">Privacy policy</a></dd></div>{{ end }}
+      <div><dt>Help</dt><dd>{{ with site.GetPage (printf "/legal/%s-support" $name) }}<a href="{{ .RelPermalink }}">Support</a>{{ else }}<a href="mailto:{{ site.Params.email }}?subject={{ .Title }}">Email support</a>{{ end }}</dd></div>
+    </dl>
+  </div>
+</article>
+{{ with index (partialCached "post-map.html" .) $name }}
+<section><h2>Posts about {{ $.Title }}</h2><ul class="posts">{{ range first 5 . }}{{ partial "post-row.html" (dict "page" . "format" "Jan 2, 2006") }}{{ end }}</ul></section>
+{{ end }}
+{{ with first 3 ((where site.RegularPages "Section" "apps").Related .) }}
+<section><h2>Similar apps</h2><div class="grid">{{ range . }}{{ partial "app-row.html" . }}{{ end }}</div></section>
+{{ end }}
+{{ end }}

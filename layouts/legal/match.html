@@ -1,0 +1,37 @@
+{{- /* Where Fandom Đóm's QR codes lead when the app doesn't open by itself. The light's color and beat
+       come after the "#", so they never reach the server. In the legal section, so it has no analytics. */ -}}
+{{ define "head" }}<meta name="robots" content="noindex">{{ end }}
+{{ define "main" }}
+{{ $app := site.GetPage "/apps/fandom-dom" }}
+{{ $store := partial "store-url.html" $app }}
+{{ $play := $app.Params.google_play }}
+<article class="post">
+  <header><h1>{{ .Title }}</h1></header>
+  <div class="prose">
+    {{ range slice
+      (dict "lang" "en" "text" "Your friend shared their light with you. Open the app to copy their color and beat." "open" "Open Fandom Đóm" "none" "This link has no light in it. Ask your friend to open the Match tab, and scan the code there." "get" "Don’t have the app yet? Install it, then scan the code again." "about" "About Fandom Đóm")
+      (dict "lang" "vi" "text" "Bạn của bạn vừa chia sẻ ánh sáng với bạn. Mở ứng dụng để có cùng màu và cùng nhịp." "open" "Mở Fandom Đóm" "none" "Liên kết này không có thông tin đèn. Hãy nhờ bạn của bạn mở tab Khớp đèn rồi quét mã ở đó." "get" "Chưa có ứng dụng? Hãy cài đặt rồi quét lại mã." "about" "Giới thiệu Fandom Đóm")
+    }}
+    <section lang="{{ .lang }}">
+      <p>{{ .text }}</p>
+      <p><a class="button match" href="fandomdom://match" hidden>{{ .open }}</a></p>
+      <p class="no-light" hidden>{{ .none }}</p>
+      <p>{{ .get }}</p>
+      <p>{{ with $store }}<a href="{{ . }}">App Store</a> · {{ end }}{{ with $play }}{{ if ne . "soon" }}<a href="https://play.google.com/store/apps/details?id={{ . }}">Google Play</a> · {{ end }}{{ end }}<a href="{{ $app.RelPermalink }}">{{ .about }}</a></p>
+    </section>
+    {{ end }}
+  </div>
+</article>
+<script>
+addEventListener("hashchange", show);
+show();
+function show() {
+  const light = location.hash.slice(1);
+  for (const link of document.querySelectorAll(".match")) {
+    link.hidden = !light;
+    link.href = "fandomdom://match?" + light;
+  }
+  for (const note of document.querySelectorAll(".no-light")) note.hidden = !!light;
+}
+</script>
+{{ end }}

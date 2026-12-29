@@ -1,0 +1,8 @@
+{{- /* The one place that pages a list, so the head and the body agree. */ -}}
+{{- $pager := "" -}}
+{{- if eq .Section "blog" -}}
+  {{- $pager = .Paginate (.RegularPagesRecursive.ByDate.Reverse.GroupByDate "2006") -}}
+{{- else -}}
+  {{- $pager = .Paginate .RegularPagesRecursive.ByDate.Reverse -}}
+{{- end -}}
+{{- return $pager -}}

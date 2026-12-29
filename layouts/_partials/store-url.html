@@ -1,0 +1,1 @@
+{{ $u := "" }}{{ with .Params.app_store }}{{ $u = printf "https://apps.apple.com/app/id%v" . }}{{ end }}{{ return $u }}

@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{ $pager := partial "pager.html" . }}
+<h1>{{ .Title }}</h1>
+{{ if ge (len .RegularPagesRecursive) site.Params.showFiltersFrom }}{{ partial "chips.html" (dict "page" . "all" . "taxonomy" "tags" "max" 8 "label" "Topics") }}<p class="all-topics"><a href="/tags/">All topics</a></p>{{ end }}
+<div data-list>
+{{ range $pager.PageGroups }}<section class="year" data-year="{{ .Key }}"><h2>{{ .Key }}</h2><ul class="posts">{{ range .Pages }}{{ partial "post-row.html" (dict "page" . "format" "Jan 2") }}{{ end }}</ul></section>{{ end }}
+</div>
+{{ partial "more.html" $pager }}
+{{ end }}

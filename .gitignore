@@ -1,0 +1,14 @@
+.DS_Store
+/public/
+/resources/
+.hugo_build.lock
+__pycache__/
+.claude/settings.local.json
+
+# Never publish keys or passwords.
+.env*
+*.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision

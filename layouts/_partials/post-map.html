@@ -1,0 +1,6 @@
+{{- /* App folder name -> posts that list it under "apps:". Built once. */ -}}
+{{- $map := dict -}}
+{{- range $post := where (where site.RegularPages "Section" "blog") "Params.apps" "ne" nil -}}
+  {{- range $post.Params.apps -}}{{- $map = merge $map (dict . (index $map . | default slice | append (slice $post))) -}}{{- end -}}
+{{- end -}}
+{{- return $map -}}
