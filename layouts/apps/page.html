@@ -1,3 +1,11 @@
+{{ define "preload" }}
+{{- $portrait := slice -}}
+{{- range .Resources.Match "screenshot-*" }}{{ if gt .Height .Width }}{{ $portrait = $portrait | append . }}{{ end }}{{ end -}}
+{{- with index $portrait 0 -}}
+  {{- $s := .Resize "248x webp" }}{{ $l := .Resize "496x webp" -}}
+<link rel="preload" as="image" href="{{ $l.RelPermalink }}" imagesrcset="{{ $s.RelPermalink }} 248w, {{ $l.RelPermalink }} 496w" imagesizes="(max-width: 700px) 172px, 236px" fetchpriority="high">
+{{- end -}}
+{{ end }}
 {{ define "head" }}
 {{ with .Params.app_store }}<meta name="apple-itunes-app" content="app-id={{ . }}">{{ end }}
 {{ $systems := slice }}{{ range .Params.platforms }}{{ $systems = $systems | append (index site.Params.systems . | default .) }}{{ end }}

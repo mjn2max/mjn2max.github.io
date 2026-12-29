@@ -167,3 +167,46 @@ if (shots.length) {
     if (e.key === "ArrowLeft") { e.preventDefault(); show(idx - 1); }
   });
 }
+
+// Light / Dark theme toggle.
+const themeBtn = document.querySelector("[data-theme-toggle]");
+if (themeBtn) {
+  const root = document.documentElement;
+  const darkQuery = matchMedia("(prefers-color-scheme: dark)");
+  const isDark = () => root.dataset.theme === "dark" || (!root.dataset.theme && darkQuery.matches);
+  const syncTheme = () => {
+    const dark = isDark();
+    themeBtn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    themeBtn.setAttribute("aria-pressed", String(dark));
+  };
+  themeBtn.hidden = false;
+  syncTheme();
+  themeBtn.addEventListener("click", () => {
+    const next = isDark() ? "light" : "dark";
+    root.dataset.theme = next;
+    try { localStorage.setItem("theme", next); } catch {}
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
+      m.removeAttribute("media");
+      m.content = next === "dark" ? "#0e0e10" : "#ffffff";
+    });
+    syncTheme();
+  });
+}
+
+// Copy-to-clipboard button on code blocks.
+if (navigator.clipboard) {
+  document.querySelectorAll(".prose pre > code").forEach((code) => {
+    const pre = code.parentElement;
+    const btn = pre.appendChild(document.createElement("button"));
+    btn.type = "button";
+    btn.className = "copy-btn";
+    btn.textContent = "Copy";
+    btn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        btn.textContent = "Copied ✓";
+        setTimeout(() => { btn.textContent = "Copy"; }, 1500);
+      } catch {}
+    });
+  });
+}

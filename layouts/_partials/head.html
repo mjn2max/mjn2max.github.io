@@ -7,6 +7,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e0e10">
+<script>(()=>{try{const t=localStorage.getItem("theme");if(t==="light"||t==="dark"){document.documentElement.dataset.theme=t;document.querySelectorAll('meta[name="theme-color"]').forEach(m=>{m.removeAttribute("media");m.content=t==="dark"?"#0e0e10":"#ffffff"})}}catch{}})()</script>
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 {{ if eq .Kind "404" }}<meta name="robots" content="noindex">{{ else }}<link rel="canonical" href="{{ $url }}">{{ end }}
@@ -29,14 +32,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon/32.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon/96.png">
 <link rel="apple-touch-icon" href="/favicon/apple.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="{{ site.Title }}" href="/feed.xml">
 {{ $css := resources.Get "css/main.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
-{{ $js := resources.Get "js/site.js" | minify | fingerprint -}}
-<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
-<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/feed.xml"}}]},"eagerness":"moderate"}]}</script>
-{{ if and hugo.IsProduction (ne .Section "legal") -}}
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config",{{ site.Params.analytics }},{allow_google_signals:false,allow_ad_personalization_signals:false});
-// Google's script is larger than the page, so it waits until the page has loaded.
-addEventListener("load",()=>{const add=()=>{const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+{{ site.Params.analytics }};document.head.append(s)};window.requestIdleCallback?requestIdleCallback(add,{timeout:2000}):setTimeout(add,200)});</script>
-{{ end -}}

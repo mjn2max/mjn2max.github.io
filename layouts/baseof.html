@@ -2,6 +2,15 @@
 <html lang="en">
 <head>
 {{ partial "head.html" . }}
+{{ block "preload" . }}{{ end }}
+{{ $js := resources.Get "js/site.js" | minify | fingerprint -}}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/feed.xml"}}]},"eagerness":"moderate"}]}</script>
+{{ if and hugo.IsProduction (ne .Section "legal") -}}
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config",{{ site.Params.analytics }},{allow_google_signals:false,allow_ad_personalization_signals:false});
+// Google's script is larger than the page, so it waits until the page has loaded.
+addEventListener("load",()=>{const add=()=>{const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+{{ site.Params.analytics }};document.head.append(s)};window.requestIdleCallback?requestIdleCallback(add,{timeout:2000}):setTimeout(add,200)});</script>
+{{ end -}}
 {{ block "head" . }}{{ end }}
 </head>
 <body>

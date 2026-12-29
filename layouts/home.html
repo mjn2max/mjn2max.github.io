@@ -1,7 +1,4 @@
-{{ define "head" }}
-{{ $avatar := (resources.Get "images/profile.webp").Resize "400x webp" }}
-{{ $me := dict "@type" "Person" "name" site.Title "url" .Permalink "image" $avatar.Permalink "jobTitle" site.Params.tagline "sameAs" (slice (printf "https://github.com/%s" site.Params.github) (printf "https://twitter.com/%s" site.Params.twitter) "https://codepassion.dev/") }}
-<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" .Permalink "description" site.Params.description "author" $me | jsonify | safeJS }}</script>
+{{ define "preload" }}
 {{ with site.GetPage (printf "/apps/%s" .Params.hero.app) }}
   {{- $portrait := slice -}}
   {{- range .Resources.Match "screenshot-*" }}{{ if gt .Height .Width }}{{ $portrait = $portrait | append . }}{{ end }}{{ end -}}
@@ -10,6 +7,11 @@
 <link rel="preload" as="image" href="{{ $l.RelPermalink }}" imagesrcset="{{ $s.RelPermalink }} 280w, {{ $l.RelPermalink }} 376w" imagesizes="(max-width: 700px) 140px, 188px" fetchpriority="high">
   {{- end -}}
 {{ end }}
+{{ end }}
+{{ define "head" }}
+{{ $avatar := (resources.Get "images/profile.webp").Resize "400x webp" }}
+{{ $me := dict "@type" "Person" "name" site.Title "url" .Permalink "image" $avatar.Permalink "jobTitle" site.Params.tagline "sameAs" (slice (printf "https://github.com/%s" site.Params.github) (printf "https://twitter.com/%s" site.Params.twitter) "https://codepassion.dev/") }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "url" .Permalink "description" site.Params.description "author" $me | jsonify | safeJS }}</script>
 {{ end }}
 {{ define "main" }}
 {{ $apps := where site.RegularPages "Section" "apps" }}

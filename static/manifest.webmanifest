@@ -1,0 +1,16 @@
+{
+  "name": "Huy D.",
+  "short_name": "Huy D.",
+  "description": "Mobile, Games & AI Developer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/favicon/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
