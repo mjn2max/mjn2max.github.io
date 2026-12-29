@@ -7,7 +7,7 @@ url: /lite-qr/privacy/
 
 Effective date: December 28, 2026
 
-Lite QR is a QR code and barcode scanner and generator for iPhone, iPad, and Android, made by Huy D.. This policy explains what the app does with your information. The short version: Lite QR doesn't collect, store on a server, sell, or share any of your data. The app has no accounts, no ads, no analytics, and no tracking, and it never connects to the internet.
+Lite QR is a QR code and barcode scanner and generator for iPhone, iPad, and Android, made by Huy D. This policy explains what the app does with your information. The short version: Lite QR doesn't collect, store on a server, sell, or share any of your data. The app has no accounts, no ads, no analytics, and no tracking, and it never connects to the internet.
 
 ## What stays on your device
 
