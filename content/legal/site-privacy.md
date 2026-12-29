@@ -1,11 +1,11 @@
 ---
 title: "Site Privacy Policy"
 description: "What this website does with your information."
-date: 2026-12-26
+date: 2026-12-29
 url: /privacy/
 ---
 
-Effective date: December 26, 2026
+Effective date: December 29, 2026
 
 This policy covers this website, made by Huy D. Each app has its own policy, linked from the app's page when it is published here.
 
@@ -21,6 +21,10 @@ Google Analytics helps show which pages people read. It sets cookies whose names
 - a random number that recognizes your browser when you come back
 
 Google's advertising features are turned off in this site's setup. Google uses the data as described in [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
+
+## Theme preference
+
+If you use the light and dark mode button in the top bar, your choice (`light` or `dark`) is saved in your browser's local storage on your device so the site remembers it on your next visit. It is never sent to any server.
 
 ## Your choices
 

@@ -3,8 +3,9 @@ title: "Clock"
 description: "Alarms, timers and world meetings in plain words"
 date: 2026-12-22T22:00:00Z
 categories: [Productivity]
-platforms: [iPhone, iPad, Mac]
+platforms: [iPhone, iPad, Mac, Android]
 app_store: "" # the number in the App Store link; empty shows "Soon"
+google_play: soon
 featured: 5 # position on Home
 icon_background: "linear-gradient(#7ab4f4, #3f6fc9)" # fills the see-through corners
 resources:
@@ -22,7 +23,7 @@ resources:
 
 ## Type it, and it's done.
 
-Clock understands plain words. Type "pasta 9 min" to start a timer, "wake 6:45 weekdays" to set an alarm, or "3pm tokyo tue" to see what time that is for you. It's made for iPhone, iPad and Mac.
+Clock understands plain words. Type "pasta 9 min" to start a timer, "wake 6:45 weekdays" to set an alarm, or "3pm tokyo tue" to see what time that is for you. It's made for iPhone, iPad, Mac and Android.
 
 ## What It Does
 
@@ -31,4 +32,4 @@ Clock understands plain words. Type "pasta 9 min" to start a timer, "wake 6:45 w
 - **People:** See each person's local time, whether they're working, and the best time for everyone to meet.
 - **Travel:** Alarms follow the local time where you are, and your home time stays in view.
 - **Mac:** Clock lives in the menu bar. Alarms and timers there are notifications, so they ring while your Mac is awake.
-- **Private:** No account, ads or tracking. Sync uses your own iCloud, and you can turn it off.
+- **Private:** No account, ads or tracking. Sync on Apple devices uses your own iCloud (and you can turn it off); Android stays completely offline with no internet permission.
