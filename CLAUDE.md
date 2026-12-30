@@ -22,7 +22,7 @@ CI uses the Hugo version in `.github/workflows/publish.yml`.
 
 ## Style
 
-- Text: plain words, short sentences, no hype. `content/apps/clock/index.md` is the model for app pages.
+- Text: plain words, short sentences, no hype. `content/apps/clockplus/index.md` is the model for app pages.
 - Code: plain CSS and JavaScript in one file each (`assets/css/main.css`, `assets/js/site.js`), no libraries. Pages must work without JavaScript.
 - Check changes at phone and desktop width, in light and dark.
 - Give images `alt`, `width` and `height`. Portrait screenshots are 828 px wide WebP named `screenshot-N.webp`, with a caption under `resources`.

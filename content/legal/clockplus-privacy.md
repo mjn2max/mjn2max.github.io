@@ -2,7 +2,8 @@
 title: "Clock Plus Privacy Policy"
 description: "What the Clock Plus app does with your information."
 date: 2026-12-27
-url: /clock/privacy/
+url: /clockplus/privacy/
+aliases: [/clock/privacy/] # the address before the app was called Clock Plus
 ---
 
 Effective date: December 27, 2026
