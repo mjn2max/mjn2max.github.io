@@ -21,22 +21,14 @@ import clean_images
 KEEP = """
 /
 /.well-known/apple-app-site-association
-/about/
 /apps/
 /blog/
-/clock/
-/clock/privacy/
-/clock/support/
-/clockplus/
-/clockplus/privacy/
-/clockplus/support/
-/country-list/
-/country-list/privacy/
-/country-list/support/
+/clock-plus/
+/clock-plus/privacy/
+/clock-plus/support/
 /country-lookup/
 /country-lookup/privacy/
 /country-lookup/support/
-/designing-clock/
 /designing-clock-plus/
 /efficiency-work-and-time-management/
 /fandom-dom/
@@ -47,7 +39,6 @@ KEEP = """
 /lite-qr/privacy/
 /magic-mousepad/
 /privacy/
-/projects/
 /random-now/
 /random-now/privacy/
 /stay-focused-and-self-discipline/

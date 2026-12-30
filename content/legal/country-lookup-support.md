@@ -3,7 +3,6 @@ title: "Country Lookup Support"
 description: "Help with search, widgets and the Daily Flag in the Country Lookup app."
 date: 2026-12-28
 url: /country-lookup/support/
-aliases: [/country-list/support/] # the address before the app was called Country Lookup
 ---
 
 Questions or feedback? Email [appstore@codepassion.dev](mailto:appstore@codepassion.dev).

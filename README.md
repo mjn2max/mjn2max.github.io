@@ -20,7 +20,7 @@ Open http://localhost:1313. `-D` also shows drafts.
 hugo new content apps/my-app
 ```
 
-This makes `content/apps/my-app/index.md`; the page address will be `/my-app/`.
+This makes `content/apps/my-app/index.md`; the page address will be `/my-app/`. Use the app's name in lowercase, with words joined by hyphens: Clock Plus is `clock-plus`.
 
 1. Fill in the settings at the top. Categories and platforms must be on the lists in `hugo.toml`.
 2. Add `icon.png` (at least 512 × 512) and `screenshot-1.webp`, `screenshot-2.webp` and so on to the same folder. Hugo makes the smaller sizes and the link preview.

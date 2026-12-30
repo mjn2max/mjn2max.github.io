@@ -1,6 +1,5 @@
 ---
 title: "Country Lookup"
-aliases: [/country-list/] # the address before the app was called Country Lookup
 description: "Ask about any country, even offline"
 date: 2026-12-28T00:00:00Z
 categories: [Travel]

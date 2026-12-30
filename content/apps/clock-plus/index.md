@@ -1,6 +1,5 @@
 ---
 title: "Clock Plus"
-aliases: [/clock/] # the address before the app was called Clock Plus
 description: "Alarms, timers and world meetings in plain words"
 date: 2026-12-22T22:00:00Z
 categories: [Productivity]
