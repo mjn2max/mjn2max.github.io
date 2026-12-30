@@ -1,13 +1,13 @@
 ---
-title: "Ask a Country Privacy Policy"
-description: "What the Ask a Country app does with your information."
+title: "Country Lookup Privacy Policy"
+description: "What the Country Lookup app does with your information."
 date: 2026-12-28
 url: /country-list/privacy/
 ---
 
 Effective date: December 28, 2026
 
-Ask a Country is made by Huy D. It doesn't collect any data about you. There are no accounts, ads, analytics or tracking.
+Country Lookup is made by Huy D. It doesn't collect any data about you. There are no accounts, ads, analytics or tracking.
 
 ## What stays on your device
 

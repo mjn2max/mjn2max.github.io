@@ -1,5 +1,5 @@
 ---
-title: "Ask a Country"
+title: "Country Lookup"
 description: "Ask about any country, even offline"
 date: 2026-12-28T00:00:00Z
 categories: [Travel]
@@ -10,7 +10,7 @@ google_play: soon
 
 ## Ask, and there's the answer.
 
-Type "capital of Peru", "time in Japan" or "Vietnam vs France". Ask a Country knows 250 countries and territories, and it works offline. Every answer names its source.
+Type "capital of Peru", "time in Japan" or "Vietnam vs France". Country Lookup knows 250 countries and territories, and it works offline. Every answer names its source.
 
 ## What It Does
 

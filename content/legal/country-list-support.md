@@ -1,6 +1,6 @@
 ---
-title: "Ask a Country Support"
-description: "Help with search, widgets and the Daily Flag in the Ask a Country app."
+title: "Country Lookup Support"
+description: "Help with search, widgets and the Daily Flag in the Country Lookup app."
 date: 2026-12-28
 url: /country-list/support/
 ---
@@ -36,7 +36,7 @@ Open the Saved tab, then Settings, then Your Country. Comparisons, time differen
 
 ## The daily reminder doesn't come
 
-Open the Saved tab, then Settings, and check that the Daily Flag reminder is on. If notifications are off for Ask a Country, turn them on in your device's settings.
+Open the Saved tab, then Settings, and check that the Daily Flag reminder is on. If notifications are off for Country Lookup, turn them on in your device's settings.
 
 - There is no reminder on a day when you have already played.
 - **Android:** the reminder can come up to an hour late, because Android saves battery.
@@ -44,4 +44,4 @@ Open the Saved tab, then Settings, and check that the Daily Flag reminder is on.
 
 ## My atlas isn't on my other device
 
-Ask a Country has no account and doesn't sync. A device backup can include your atlas, so it can move to a new phone when you restore one.
+Country Lookup has no account and doesn't sync. A device backup can include your atlas, so it can move to a new phone when you restore one.
