@@ -19,7 +19,7 @@ IP Widgets is a network utility app for iPhone, iPad, and Android that shows you
 To display your public IP address, geolocation, ISP, and ASN (or when you use the Lookup tool), the app makes direct HTTPS requests from your device to public IP lookup services:
 
 - `api.ipify.org` / `api6.ipify.org` (fallback: `ipv4.icanhazip.com` / `ipv6.icanhazip.com`) to determine your public IPv4 and IPv6 addresses.
-- `ipwho.is` (fallback: `ipinfo.io`) to retrieve approximate city-level geolocation, ISP, and ASN metadata for your public IP or a queried IP/hostname.
+- `ipwho.is` (fallback: `free.freeipapi.com`) to retrieve approximate city-level geolocation, ISP, and ASN metadata for your public IP or a queried IP/hostname.
 
 The app also connects to:
 
