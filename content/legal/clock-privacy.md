@@ -1,17 +1,17 @@
 ---
-title: "Typeclock Privacy Policy"
-description: "What the Typeclock app does with your information."
+title: "Clock Plus Privacy Policy"
+description: "What the Clock Plus app does with your information."
 date: 2026-12-27
 url: /clock/privacy/
 ---
 
 Effective date: December 27, 2026
 
-Typeclock is an alarm, timer and time zone app for iPhone, iPad, Mac and Android, made by Huy D. This policy explains what the app does with your information. The short version: Typeclock doesn't collect, sell or share any of your data. It has no accounts, no ads, no analytics and no tracking, and we have no server.
+Clock Plus is an alarm, timer and time zone app for iPhone, iPad, Mac and Android, made by Huy D. This policy explains what the app does with your information. The short version: Clock Plus doesn't collect, sell or share any of your data. It has no accounts, no ads, no analytics and no tracking, and we have no server.
 
 ## What the app stores
 
-Typeclock saves this on your device:
+Clock Plus saves this on your device:
 
 - Your alarms, timers and presets, and the stopwatch with its laps
 - Your home city and working hours
@@ -27,15 +27,15 @@ The Android app doesn't sync. It has no permission to use the internet.
 
 ## Permissions
 
-Typeclock asks to set alarms and send notifications so that alarms and timers can ring. It doesn't ask for your location. It uses your device's time zone.
+Clock Plus asks to set alarms and send notifications so that alarms and timers can ring. It doesn't ask for your location. It uses your device's time zone.
 
-On Android it also uses permissions to ring at the exact time, show over the lock screen, vibrate, keep the phone awake while it rings, and set your alarms again after a restart. The phone's assistant can ask Typeclock to set an alarm or a timer.
+On Android it also uses permissions to ring at the exact time, show over the lock screen, vibrate, keep the phone awake while it rings, and set your alarms again after a restart. The phone's assistant can ask Clock Plus to set an alarm or a timer.
 
-When you copy a time to share, Typeclock puts that text on the clipboard.
+When you copy a time to share, Clock Plus puts that text on the clipboard.
 
 ## Backups
 
-If you back up your device, the backup can include Typeclock's data, like other app data. On Android, backups go to your own Google Account if they are turned on in your phone's settings, under [Google's privacy policy](https://policies.google.com/privacy), and Typeclock's data can move to a new phone when you set it up from the old one. We can't see any of it.
+If you back up your device, the backup can include Clock Plus's data, like other app data. On Android, backups go to your own Google Account if they are turned on in your phone's settings, under [Google's privacy policy](https://policies.google.com/privacy), and Clock Plus's data can move to a new phone when you set it up from the old one. We can't see any of it.
 
 ## Deleting your data
 
@@ -43,7 +43,7 @@ Delete items in the app, or delete the app. To remove what is stored in iCloud, 
 
 ## Children
 
-Typeclock is a general-audience app. It isn't directed at children and doesn't knowingly collect information from anyone, including children.
+Clock Plus is a general-audience app. It isn't directed at children and doesn't knowingly collect information from anyone, including children.
 
 ## Changes
 
