@@ -33,6 +33,9 @@ KEEP = """
 /country-list/
 /country-list/privacy/
 /country-list/support/
+/country-lookup/
+/country-lookup/privacy/
+/country-lookup/support/
 /designing-clock/
 /designing-clock-plus/
 /efficiency-work-and-time-management/

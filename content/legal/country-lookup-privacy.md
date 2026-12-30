@@ -2,7 +2,8 @@
 title: "Country Lookup Privacy Policy"
 description: "What the Country Lookup app does with your information."
 date: 2026-12-28
-url: /country-list/privacy/
+url: /country-lookup/privacy/
+aliases: [/country-list/privacy/] # the address before the app was called Country Lookup
 ---
 
 Effective date: December 28, 2026
