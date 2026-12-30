@@ -30,6 +30,9 @@ KEEP = """
 /clockplus/
 /clockplus/privacy/
 /clockplus/support/
+/country-list/
+/country-list/privacy/
+/country-list/support/
 /designing-clock/
 /designing-clock-plus/
 /efficiency-work-and-time-management/
