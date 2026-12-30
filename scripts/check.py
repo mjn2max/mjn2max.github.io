@@ -27,6 +27,11 @@ KEEP = """
 /clock/
 /clock/privacy/
 /clock/support/
+/clockplus/
+/clockplus/privacy/
+/clockplus/support/
+/designing-clock/
+/designing-clock-plus/
 /efficiency-work-and-time-management/
 /fandom-dom/
 /fandom-dom/match/

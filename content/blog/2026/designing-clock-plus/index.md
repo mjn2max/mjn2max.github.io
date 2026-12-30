@@ -1,14 +1,15 @@
 ---
 title: "Designing Clock Plus: Natural-Language Alarms and Timers"
+aliases: [/designing-clock/]
 description: "Why I built an alarm, timer, and world time app around typing plain words instead of tapping through pickers."
 date: 2026-12-26T10:00:00Z
 tags: [ios, android, development]
-apps: [clock]
+apps: [clockplus]
 ---
 
 Most clock apps make simple tasks take too many taps. Setting a 9-minute timer or checking what 3 PM in Tokyo is next Tuesday usually means switching tabs, scrolling through spinning wheels, and doing mental math.
 
-When I started designing [Clock Plus](/clock/), I wanted one fast input bar that understands plain words:
+When I started designing [Clock Plus](/clockplus/), I wanted one fast input bar that understands plain words:
 
 ```text
 pasta 9 min
@@ -36,4 +37,4 @@ Instead of a plain list of city clocks, Clock Plus lets you add people along wit
 
 A clock app has no reason to know who you are. Clock Plus has no accounts, no ads, and no tracking. On Apple devices, sync uses your own iCloud account (and you can turn it off anytime). On Android, the app stays completely offline and does not even request internet permission.
 
-You can see more screenshots and details on the [Clock Plus page](/clock/) or read the full command list on [Clock Plus Support](/clock/support/).
+You can see more screenshots and details on the [Clock Plus page](/clockplus/) or read the full command list on [Clock Plus Support](/clockplus/support/).

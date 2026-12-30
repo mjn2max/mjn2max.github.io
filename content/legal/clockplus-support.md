@@ -2,7 +2,8 @@
 title: "Clock Plus Support"
 description: "Help with alarms, timers and sync in the Clock Plus app."
 date: 2026-12-27
-url: /clock/support/
+url: /clockplus/support/
+aliases: [/clock/support/] # the address before the app was called Clock Plus
 ---
 
 Questions or feedback? Email [appstore@codepassion.dev](mailto:appstore@codepassion.dev).
