@@ -2,6 +2,7 @@
 title: "IP Widget"
 description: "Live IP, VPN & network widgets"
 date: 2026-12-29T17:15:00Z
+aliases: [/ip-widgets/]
 lastmod: 2026-12-29
 categories: [Utilities, Developer tools]
 platforms: [iPhone, iPad, Android]
@@ -37,4 +38,4 @@ IP Widget shows your live public IPv4 and IPv6 addresses, local network interfac
 
 ## Support
 
-Questions, feedback, or bug reports: [appstore@codepassion.dev](mailto:appstore@codepassion.dev). See the [Privacy Policy](/ip-widgets/privacy/).
+Questions, feedback, or bug reports: [appstore@codepassion.dev](mailto:appstore@codepassion.dev). See the [Privacy Policy](/ip-widget/privacy/).

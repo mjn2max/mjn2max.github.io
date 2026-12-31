@@ -2,7 +2,8 @@
 title: "IP Widget Privacy Policy"
 description: "What the IP Widget app does with your information."
 date: 2026-12-30
-url: /ip-widgets/privacy/
+url: /ip-widget/privacy/
+aliases: [/ip-widgets/privacy/]
 ---
 
 Effective date: December 30, 2026

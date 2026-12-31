@@ -35,6 +35,10 @@ KEEP = """
 /fandom-dom/match/
 /fandom-dom/privacy/
 /getting-started-with-ios-development/
+/ip-widget/
+/ip-widget/privacy/
+/ip-widgets/
+/ip-widgets/privacy/
 /lite-qr/
 /lite-qr/privacy/
 /magic-mousepad/
