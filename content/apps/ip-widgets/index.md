@@ -1,5 +1,5 @@
 ---
-title: "IP Widgets"
+title: "IP Widget"
 description: "Live IP, VPN & network widgets"
 date: 2026-12-29T17:15:00Z
 lastmod: 2026-12-29
@@ -25,7 +25,7 @@ resources:
 
 ## Your live IP and VPN status, at a glance.
 
-IP Widgets shows your live public IPv4 and IPv6 addresses, local network interfaces, geolocation, ISP/ASN, latency, DNS resolver, and VPN status — inside the app and directly on your Home Screen, Lock Screen, StandBy, and Control Center.
+IP Widget shows your live public IPv4 and IPv6 addresses, local network interfaces, geolocation, ISP/ASN, latency, DNS resolver, and VPN status — inside the app and directly on your Home Screen, Lock Screen, StandBy, and Control Center.
 
 ## What It Does
 
