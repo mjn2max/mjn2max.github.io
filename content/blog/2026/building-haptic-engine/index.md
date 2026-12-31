@@ -43,7 +43,7 @@ One surprising constraint along the way: the JVM enforces a 64 KB bytecode limit
 
 A few small choices made the library much nicer to use in real apps:
 
-- **Zero dependencies** on both Swift Package Manager and Maven Central (`dev.codepassion:hapticengine`).
+- **Zero dependencies** on both Swift Package Manager and Maven Central (`io.github.mjn2max:hapticengine`).
 - **Automatic recovery on iOS** after an app returns from the background or the system resets the haptic engine.
 - **Testable by default** via a lightweight `Sendable` protocol on iOS and an interface on Android, so previews and unit tests can swap in a no-op fake.
 
