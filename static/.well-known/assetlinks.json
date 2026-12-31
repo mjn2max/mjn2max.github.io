@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mjn2max.fandomdom",
+      "sha256_cert_fingerprints": [
+        "41:05:E7:16:AC:EB:DB:26:C4:2A:65:51:C4:ED:CD:27:BA:C5:AB:CC:B5:7B:B9:01:90:0E:DF:2D:B3:B6:F9:0E",
+        "25:1A:36:F4:B2:E8:25:10:6C:AF:54:7B:66:64:EC:55:B5:86:9C:41:0F:A4:53:0E:21:EF:99:79:68:C1:C5:7B",
+        "FC:42:A1:DC:7A:11:56:DC:5B:D6:D2:4F:E6:3F:47:C2:CD:45:48:8F:3F:FF:1A:D9:BB:79:A2:C3:68:10:D3:41"
+      ]
+    }
+  }
+]

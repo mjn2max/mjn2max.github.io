@@ -21,6 +21,7 @@ import clean_images
 KEEP = """
 /
 /.well-known/apple-app-site-association
+/.well-known/assetlinks.json
 /apps/
 /blog/
 /clock-plus/
