@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["75M6GV5KG9.io.github.mjn2max.fandomdom"],
+        "appIDs": ["75M6GV5KG9.io.github.mjn2max.Fandom-Dom"],
         "components": [
           { "/": "/fandom-dom/match/" },
           { "/": "/fandom-dom/match" }
