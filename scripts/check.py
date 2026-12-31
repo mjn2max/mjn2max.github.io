@@ -36,6 +36,8 @@ KEEP = """
 /fandom-dom/match/
 /fandom-dom/privacy/
 /getting-started-with-ios-development/
+/haptic-engine/
+/haptic-engine/privacy/
 /ip-widget/
 /ip-widget/privacy/
 /ip-widgets/
