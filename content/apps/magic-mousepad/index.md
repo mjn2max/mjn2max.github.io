@@ -11,23 +11,30 @@ price: Free
 featured: 3 # position on Home
 resources:
   - src: screenshot-1.webp
-    title: "Choosing a 30-second timer"
+    title: "Choosing a timer of 2 minutes 30 seconds"
   - src: screenshot-2.webp
-    title: "Choosing a timer of 2 minutes 45 seconds"
-  - src: screenshot-3.webp
     title: "Countdown to the next vibration"
-  - src: screenshot-4.webp
+  - src: screenshot-3.webp
     title: "Phone vibrating to move the mouse"
+  - src: screenshot-4.webp
+    title: "Settings for the vibration, appearance and tips"
+  - src: screenshot-5.webp
+    title: "Dark appearance"
 ---
 
 ## Put your mouse on your phone.
 
-Magic Mousepad makes your phone vibrate at the interval you choose. Rest your computer mouse on the phone, and each vibration moves it a little, so the computer doesn't go idle. You can also use it as a timer that buzzes to keep you on track.
+Magic Mousepad makes your iPhone vibrate at the interval you choose. Rest your computer mouse on the phone, and each vibration moves it a little, so the computer doesn't go idle. You can also use it as a timer that buzzes to keep you on track.
+
+Keep the app open while it runs, because an iPhone app can't vibrate in the background.
 
 ## What It Does
 
-- **Interval:** Choose the time between vibrations.
+- **Interval:** Choose the time between vibrations, from 15 seconds to almost an hour.
 - **Repeat:** Let it run until you stop it.
 - **Countdown:** See the time left until the next vibration.
-- **Mouse:** Keep your computer awake and its screen unlocked, without extra software.
-- **Reminder:** Get a gentle buzz at a set interval while you work.
+- **Patterns:** Try six vibrations and keep the one that moves your mouse best.
+- **Length:** Make each vibration last 3, 6 or 10 seconds.
+- **Appearance:** Use it in light or dark.
+- **Accessibility:** Works with VoiceOver and larger text sizes.
+- **Tips:** The app is free. You can leave a tip, which doesn't unlock anything.

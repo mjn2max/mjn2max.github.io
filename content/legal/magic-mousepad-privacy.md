@@ -1,17 +1,21 @@
 ---
 title: "Magic Mousepad Privacy Policy"
 description: "What the Magic Mousepad app does with your information."
-date: 2026-12-29
+date: 2026-12-31
 url: /magic-mousepad/privacy/
 ---
 
-Effective date: December 29, 2026
+Effective date: December 31, 2026
 
-Magic Mousepad is a vibrating timer app for iPhone and iPad, made by Huy D. This policy explains what the app does with your information. The short version: Magic Mousepad doesn't collect, sell or share any of your data. It has no accounts, no ads, no analytics and no tracking, and we have no server.
+Magic Mousepad is a vibrating timer app for iPhone, made by Huy D. This policy explains what the app does with your information. The short version: Magic Mousepad doesn't collect, sell or share any of your data. It has no accounts, no ads, no analytics and no tracking, and we have no server.
 
 ## What stays on your device
 
-Magic Mousepad saves your timer interval settings locally on your device so they stay ready the next time you open the app. We can't see any of this.
+Magic Mousepad saves your settings on your device, so they are ready the next time you open the app: the time between vibrations, the vibration pattern and length, and the light or dark appearance. We can't see any of this.
+
+## Tips
+
+You can leave an optional tip. Apple handles the payment under its own privacy policy. We never see your name or payment details, and the app keeps no record of your tips. Apple gives us sales reports that don't identify you.
 
 ## Backups
 
