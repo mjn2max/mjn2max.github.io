@@ -1,18 +1,18 @@
 ---
 title: "IP Widget Privacy Policy"
 description: "What the IP Widget app does with your information."
-date: 2026-12-30
+date: 2026-12-31
 url: /ip-widget/privacy/
 aliases: [/ip-widgets/privacy/]
 ---
 
-Effective date: December 30, 2026
+Effective date: December 31, 2026
 
-IP Widget is a network utility app for iPhone, iPad, and Android that shows your current public IP address, local network interfaces, geolocation, ISP/ASN, latency, DNS resolver, and VPN status in the app and on your Home Screen and Lock Screen widgets. The app has no user accounts, no analytics, and no advertising SDKs.
+IP Widget is a network utility app for iPhone, iPad, and Android that shows your current public IP address, local network interfaces, geolocation, ISP/ASN, latency, and DNS resolver in the app and on your Home Screen and Lock Screen widgets. The app has no user accounts, no analytics, and no advertising SDKs.
 
 ## What stays on your device
 
-- **Local network interfaces & connection state**: Read on-device to show your LAN IP addresses, active connection type (Wi-Fi, Cellular, Ethernet, Offline), system DNS servers, and VPN/proxy status. IP Widget does not request Location permission or read your Wi-Fi network name (SSID).
+- **Local network interfaces & connection state**: Read on-device to show your LAN IP addresses, active connection type (Wi-Fi, Cellular, Ethernet, Offline), system DNS servers, and proxy status. IP Widget does not request Location permission or read your Wi-Fi network name (SSID).
 - **Cached snapshot, IP change history, pinned lookups, and settings**: Saved locally on your device (in the App Group container on iOS and private SharedPreferences on Android) so the app and its widgets stay in sync. The app does not upload this data; see Backups below.
 
 ## What is sent, and to whom
