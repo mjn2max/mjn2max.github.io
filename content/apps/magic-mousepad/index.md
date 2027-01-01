@@ -36,3 +36,5 @@ Keep the app open while it runs, because an iPhone app can't vibrate in the back
 - **Appearance:** Use it in light or dark.
 - **Accessibility:** Works with VoiceOver and larger text sizes.
 - **Tips:** The app is free. You can leave a tip, which doesn't unlock anything.
+
+The app icon is adapted from an image by [Vectorportal.com](https://www.vectorportal.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
