@@ -2,7 +2,7 @@
 title: "Lite QR"
 description: "Scan and create QR codes"
 date: 2023-04-08T22:15:00Z
-lastmod: 2026-12-23
+lastmod: 2026-12-31
 categories: [Utilities]
 platforms: [iPhone, iPad]
 requires: "iOS 17.6"
@@ -11,6 +11,8 @@ google_play: soon
 price: Free
 featured: 1 # position on Home
 updates:
+  - version: "2.1"
+    notes: "Faster History and search, and results that open more quickly. The camera pauses while you pick a photo, bookmarking several scans no longer creates duplicates, and contacts and locations are read from more kinds of codes."
   - version: "2.0"
     notes: "A big update with a brand-new look: barcodes, scanning from photos, one-tap actions, link safety warnings, more kinds of codes to create, and history with bookmarks and search."
 resources:

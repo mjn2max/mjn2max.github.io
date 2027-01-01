@@ -3,7 +3,7 @@ title: "Magic Mousepad"
 description: "A vibrating timer that can move your mouse"
 date: 2023-05-12T02:45:00Z
 categories: [Productivity]
-platforms: [iPhone, iPad]
+platforms: [iPhone]
 requires: "iOS 17.6"
 app_store: "6738300501" # the number in the App Store link; empty shows "Soon"
 google_play: soon

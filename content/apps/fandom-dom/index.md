@@ -4,16 +4,18 @@ description: "Let your light shine, Đóm!"
 date: 2025-06-03T22:00:00Z
 categories: [Lifestyle]
 platforms: [iPhone, iPad]
+requires: "iOS 17"
 app_store: "" # the number in the App Store link; empty shows "Soon"
 google_play: soon
+price: Free
 featured: 6 # position on Home
 resources:
   - src: screenshot-1.webp
-    title: "Đóm the firefly glowing gold, with the color and beat controls"
+    title: "Đóm the firefly glowing pink, with the color and beat controls"
   - src: screenshot-2.webp
-    title: "Concert mode in pink, with a message under Đóm"
+    title: "Concert mode in purple, with a message under Đóm"
   - src: screenshot-3.webp
-    title: "An LED message scrolling along the screen"
+    title: "An LED message in big yellow letters, with the phone held sideways"
   - src: screenshot-4.webp
     title: "The QR code that friends scan to match your light"
 ---

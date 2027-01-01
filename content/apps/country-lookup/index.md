@@ -4,8 +4,10 @@ description: "Ask about any country, even offline"
 date: 2026-12-28T00:00:00Z
 categories: [Travel]
 platforms: [iPhone, iPad, Mac, Vision Pro, Android]
+requires: "iOS 18 / macOS 15 / visionOS 2 / Android 10"
 app_store: "" # the number in the App Store link; empty shows "Soon"
 google_play: soon
+price: Free
 resources:
   - src: screenshot-1.webp
     title: "The capital of Peru, answered in Country Lookup on iPhone"
