@@ -6,6 +6,17 @@ categories: [Travel]
 platforms: [iPhone, iPad, Mac, Vision Pro, Android]
 app_store: "" # the number in the App Store link; empty shows "Soon"
 google_play: soon
+resources:
+  - src: screenshot-1.webp
+    title: "The capital of Peru, answered in Country Lookup on iPhone"
+  - src: screenshot-2.webp
+    title: "Vietnam laid over France at its true size"
+  - src: screenshot-3.webp
+    title: "Plugs, driving side, emergency numbers and money for Japan"
+  - src: screenshot-4.webp
+    title: "Countries visited and wanted on the My Atlas map"
+  - src: screenshot-mac.webp
+    title: "A country page in Country Lookup on Mac"
 ---
 
 ## Ask, and there's the answer.
