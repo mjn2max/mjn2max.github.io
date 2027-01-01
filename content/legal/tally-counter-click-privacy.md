@@ -7,7 +7,7 @@ url: /tally-counter-click/privacy/
 
 Effective date: December 31, 2026
 
-Tally Counter Click is a counting app for iPhone and iPad, made by Huy D. This policy explains what the app does with your information. The short version: Tally Counter Click doesn't collect, sell or share any of your data. It has no accounts, no ads, no analytics and no tracking, and we have no server.
+Tally Counter Click is a counting app for iPhone, iPad and Android, made by Huy D. This policy explains what the app does with your information. The short version: Tally Counter Click doesn't collect, sell or share any of your data. It has no accounts, no ads, no analytics and no tracking, and we have no server.
 
 ## What stays on your device
 
@@ -19,7 +19,7 @@ You can export your saved counts as a CSV file. The app makes the file only when
 
 ## Ratings
 
-The app may ask you to rate it. Apple shows that request and handles your answer under its own privacy policy. The app isn't told whether you rated it.
+The app may ask you to rate it. On iPhone and iPad, Apple shows that request and handles your answer under its own privacy policy. On Android, tapping to rate opens the Google Play page in Google Play or your browser under Google's privacy policy. The app isn't told whether you rated it.
 
 ## Backups
 
