@@ -6,6 +6,7 @@ categories: [Utilities]
 platforms: [iPhone, iPad]
 requires: "iOS 17.6"
 app_store: "6738300374" # the number in the App Store link; empty shows "Soon"
+google_play: soon
 price: Free
 resources:
   - src: screenshot-1.webp
