@@ -23,7 +23,7 @@ hugo new content apps/my-app
 This makes `content/apps/my-app/index.md`; the page address will be `/my-app/`. Use the app's name in lowercase, with words joined by hyphens: Clock Plus is `clock-plus`.
 
 1. Fill in the settings at the top. Categories and platforms must be on the lists in `hugo.toml`.
-2. Add `icon.png` (at least 512 × 512) and `screenshot-1.webp`, `screenshot-2.webp` and so on to the same folder. Hugo makes the smaller sizes and the link preview.
+2. Add `icon.png` (at least 512 × 512) and exactly 4 portrait screenshots, `screenshot-1.webp` to `screenshot-4.webp`, to the same folder. They fill one row. A landscape one, such as `screenshot-mac.webp`, is extra and shows below the text. Hugo makes the smaller sizes and the link preview.
 3. Remove `draft: true`.
 
 `app_store` is the number in the App Store link. With it the page shows the download button, QR code and iPhone banner; without it, "Soon". `requires` is the oldest system the app runs on, as the App Store lists it.

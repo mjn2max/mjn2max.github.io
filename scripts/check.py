@@ -3,7 +3,7 @@
 
 Finds broken internal links, missing anchors, files and image sizes,
 duplicate ids and titles, invalid structured data, analytics on legal
-pages, pages that are too heavy, hidden information in images, and old
+pages, pages that are too heavy, app pages without a full row of 4 screenshots, hidden information in images, and old
 addresses that stopped working.
 """
 import gzip
@@ -130,6 +130,9 @@ for file, page in pages.items():
     size = compressed(file) + sum(compressed(target(urlsplit(c).path)) for c in page.code)
     if size > MAX_CODE:
         problems.append(f"{name}: {size:,} bytes of compressed HTML, CSS and JavaScript (at most {MAX_CODE:,})")
+    for gallery in re.findall(r'<div class="?gallery"?[ >].*?</div>', page.html, re.S):
+        if gallery.count("<img") != 4:
+            problems.append(f"{name}: {gallery.count('<img')} portrait screenshots (expected 4, to fill the row)")
     for data in re.findall(r'<script type="?application/ld\+json"?>(.*?)</script>', page.html, re.S):
         try:
             json.loads(data)

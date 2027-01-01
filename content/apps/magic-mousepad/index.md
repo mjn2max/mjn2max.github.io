@@ -18,8 +18,6 @@ resources:
     title: "Phone vibrating to move the mouse"
   - src: screenshot-4.webp
     title: "Settings for the vibration, appearance and tips"
-  - src: screenshot-5.webp
-    title: "Dark appearance"
 ---
 
 ## Put your mouse on your phone.

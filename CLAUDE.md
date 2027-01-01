@@ -26,4 +26,5 @@ CI uses the Hugo version in `.github/workflows/publish.yml`.
 - Text: plain words, short sentences, no hype. `content/apps/clock-plus/index.md` is the model for app pages.
 - Code: plain CSS and JavaScript in one file each (`assets/css/main.css`, `assets/js/site.js`), no libraries. Pages must work without JavaScript.
 - Check changes at phone and desktop width, in light and dark.
+- An app page has exactly 4 portrait screenshots, so they fill the row. Landscape ones don't count: they show below the text, named for what they show, such as `screenshot-mac.webp`. `scripts/check.py` enforces it.
 - Give images `alt`, `width` and `height`. Portrait screenshots are 828 px wide WebP named `screenshot-N.webp`, with a caption under `resources`.

@@ -15,9 +15,11 @@ resources:
   - src: screenshot-2.webp
     title: "Concert mode in purple, with a message under Đóm"
   - src: screenshot-3.webp
-    title: "An LED message in big yellow letters, with the phone held sideways"
+    title: "Writing an LED message and choosing its speed"
   - src: screenshot-4.webp
     title: "The QR code that friends scan to match your light"
+  - src: screenshot-led.webp
+    title: "An LED message in big yellow letters, with the phone held sideways"
 ---
 
 ## A lightstick in your pocket
