@@ -1,29 +1,43 @@
 ---
 title: "Text Count Privacy Policy"
 description: "What the Text Count app does with your information."
-date: 2026-12-29
+date: 2027-01-01
 url: /text-count/privacy/
 ---
 
-Effective date: December 29, 2026
+Effective date: January 1, 2027
 
-Text Count is a word and character counting app for iPhone and iPad, made by Huy D. This policy explains what the app does with your information. The short version: Text Count doesn't collect, sell or share any of your data. It has no accounts, no ads, no analytics and no tracking, and we have no server.
+Text Count is a word and character counting app made by Huy D. (CodePassion.dev). Everything you type, paste, or change in Settings stays on your device. The app does not collect, track, or send your data anywhere.
 
 ## What stays on your device
 
-Everything you type or paste into Text Count is counted locally on your device and never leaves your device. We can't see any of your text.
+- Your text in the editor, including your latest auto-saved draft when Auto-Save Draft is turned on in Settings.
+- Your app preferences (theme, editor font size, reading speed, clear confirmation, and auto-save setting), stored locally using Apple's UserDefaults.
+- Clipboard content only when you tap Paste (to read text into the editor) or Copy / Copy Stats (to write text to the clipboard).
+
+## What is sent, and to whom
+
+Nothing. Text Count does not include analytics, ads, accounts, or third-party tracking SDKs, and it makes no network requests unless you tap a support link in Settings or share text using the system Share sheet.
 
 ## Backups
 
-If you back up your device, the backup can include the app's local data, like other app data.
+Your preferences and auto-saved draft are stored in standard app storage on your device. If you have iCloud Backup or an encrypted computer backup turned on in iOS Settings, Apple may include app storage in your device backup.
 
-## Deleting your data
+## Keeping and deleting your data
 
-You can clear your text inside the app with one tap, or delete the app to remove everything it saved on your device.
+Your draft stays on your device until you clear it or delete the app.
+
+- Tap **Clear** in the app to remove the current text and saved draft immediately.
+- Turn off **Auto-Save Draft** in Settings to clear any saved draft and stop saving future drafts.
+- Delete the app from your device to remove all locally stored preferences and text.
+
+## Other apps and websites
+
+Settings includes links to the support website and email contact. Opening those links uses Safari or your mail app under their own privacy policies.
 
 ## Children
 
-Text Count is a general-audience app. It isn't directed at children and doesn't knowingly collect information from anyone, including children.
+Text Count does not collect personal information from anyone, including children.
 
 ## Changes
 
