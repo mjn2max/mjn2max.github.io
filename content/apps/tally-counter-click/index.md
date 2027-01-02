@@ -6,7 +6,6 @@ categories: [Utilities]
 platforms: [iPhone, iPad]
 requires: "iOS 17.6"
 app_store: "6738299656" # the number in the App Store link; empty shows "Soon"
-google_play: soon
 price: Free
 featured: 4 # position on Home
 updates:

@@ -33,7 +33,3 @@ Haptic Engine plays 4,000 vibration patterns on your phone, so you can choose on
 - **Private:** No account, no ads and no tracking. Favorites and history stay on your device.
 
 You need a phone that can vibrate. How a pattern feels depends on the phone.
-
-## Support
-
-Questions, feedback, or bug reports: [appstore@codepassion.dev](mailto:appstore@codepassion.dev). See the [Privacy Policy](/haptic-engine/privacy/).

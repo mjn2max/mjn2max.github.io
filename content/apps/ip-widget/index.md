@@ -35,7 +35,3 @@ IP Widget shows your live public IPv4 and IPv6 addresses, local network interfac
 - **Privacy Masking & Region Check:** One-tap IP masking for safe screen sharing. You can also choose an expected country, and see at a glance whether your public IP address is in it.
 - **History & Lookup:** Automatically logs public IP changes locally with search, filters, and CSV/JSON export; look up any IP or domain and pin frequently checked servers.
 - **Private & Zero Permissions:** No Location prompt, no accounts, no ads, and no analytics.
-
-## Support
-
-Questions, feedback, or bug reports: [appstore@codepassion.dev](mailto:appstore@codepassion.dev). See the [Privacy Policy](/ip-widget/privacy/).

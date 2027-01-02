@@ -6,7 +6,6 @@ categories: [Productivity]
 platforms: [iPhone, iPad]
 requires: "iOS 17.6"
 app_store: "6738300314" # the number in the App Store link; empty shows "Soon"
-google_play: soon
 price: Free
 featured: 2 # position on Home
 resources:
