@@ -12,7 +12,7 @@ Text Count is a word and character counting app made by Huy D. (CodePassion.dev)
 ## What stays on your device
 
 - Your text in the editor, including your latest auto-saved draft when Auto-Save Draft is turned on in Settings.
-- Your app preferences (theme, editor font size, reading speed, clear confirmation, and auto-save setting), stored locally using Apple's UserDefaults.
+- Your app preferences (theme, editor font size, reading speed, clear confirmation, and auto-save setting), stored locally on your device (UserDefaults on iOS, SharedPreferences on Android).
 - Clipboard content only when you tap Paste (to read text into the editor) or Copy / Copy Stats (to write text to the clipboard).
 
 ## What is sent, and to whom
@@ -21,7 +21,7 @@ Nothing. Text Count does not include analytics, ads, accounts, or third-party tr
 
 ## Backups
 
-Your preferences and auto-saved draft are stored in standard app storage on your device. If you have iCloud Backup or an encrypted computer backup turned on in iOS Settings, Apple may include app storage in your device backup.
+Your preferences and auto-saved draft are stored in standard app storage on your device. If you have iCloud Backup, an encrypted computer backup, or Android Auto Backup turned on in your device settings, Apple or Google may include app storage in your device backup.
 
 ## Keeping and deleting your data
 
