@@ -35,23 +35,34 @@ KEEP = """
 /fandom-dom/
 /fandom-dom/match/
 /fandom-dom/privacy/
+/fandom-dom/support/
 /getting-started-with-ios-development/
 /haptic-engine/
 /haptic-engine/privacy/
+/haptic-engine/support/
 /ip-widget/
 /ip-widget/privacy/
+/ip-widget/support/
 /ip-widgets/
 /ip-widgets/privacy/
 /lite-qr/
 /lite-qr/privacy/
+/lite-qr/support/
 /magic-mousepad/
+/magic-mousepad/privacy/
+/magic-mousepad/support/
 /privacy/
 /random-now/
 /random-now/privacy/
+/random-now/support/
 /stay-focused-and-self-discipline/
 /tags/
 /tally-counter-click/
+/tally-counter-click/privacy/
+/tally-counter-click/support/
 /text-count/
+/text-count/privacy/
+/text-count/support/
 /work-on-things-you-are-passionate/
 /feed.xml
 /sitemap.xml
@@ -133,6 +144,17 @@ for file, page in pages.items():
     for gallery in re.findall(r'<div class="?gallery"?[ >].*?</div>', page.html, re.S):
         if gallery.count("<img") != 4:
             problems.append(f"{name}: {gallery.count('<img')} portrait screenshots (expected 4, to fill the row)")
+    facts = re.search(r'<dl class="?facts"?[ >](.*?)</dl>', page.html, re.S)
+    if facts:
+        slug = name.removeprefix("/").removesuffix("/index.html")
+        dts = re.findall(r"<dt>(.*?)</dt>", facts[1])
+        for label in ("Price", "Works on", "Requires", "Category", "Privacy", "Help"):
+            if label not in dts:
+                problems.append(f"{name}: app facts missing {label}")
+        if f'href="/{slug}/privacy/"' not in facts[1] and f"href=/{slug}/privacy/" not in facts[1]:
+            problems.append(f"{name}: Privacy must link to /{slug}/privacy/")
+        if f'href="/{slug}/support/"' not in facts[1] and f"href=/{slug}/support/" not in facts[1]:
+            problems.append(f"{name}: Help must link to /{slug}/support/ (not mailto)")
     for data in re.findall(r'<script type="?application/ld\+json"?>(.*?)</script>', page.html, re.S):
         try:
             json.loads(data)

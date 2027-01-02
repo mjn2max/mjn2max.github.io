@@ -19,6 +19,11 @@
 {{ $name := .File.ContentBaseName }}
 {{- /* Mistakes in an app settings block stop the build with a clear message. */ -}}
 {{ range slice "title" "description" "categories" "platforms" }}{{ if not (index $.Params .) }}{{ errorf "%s: %q is missing" $.Path . }}{{ end }}{{ end }}
+{{ if not .Draft }}
+  {{ range slice "price" "requires" }}{{ if not (index $.Params .) }}{{ errorf "%s: %q is missing" $.Path . }}{{ end }}{{ end }}
+  {{ if not (site.GetPage (printf "/legal/%s-privacy" $name)) }}{{ errorf "%s: content/legal/%s-privacy.md is missing" .Path $name }}{{ end }}
+  {{ if not (site.GetPage (printf "/legal/%s-support" $name)) }}{{ errorf "%s: content/legal/%s-support.md is missing" .Path $name }}{{ end }}
+{{ end }}
 {{ range .Params.categories }}{{ if not (in site.Params.appCategories .) }}{{ errorf "%s: category %q is not in hugo.toml" $.Path . }}{{ end }}{{ end }}
 {{ range .Params.platforms }}{{ if not (in site.Params.appPlatforms .) }}{{ errorf "%s: platform %q is not in hugo.toml" $.Path . }}{{ end }}{{ end }}
 {{ if and (not .Draft) (not (.Resources.GetMatch "icon.*")) }}{{ errorf "%s: icon.png is missing" .Path }}{{ end }}
@@ -54,7 +59,7 @@
       {{ with .Params.requires }}<div><dt>Requires</dt><dd>{{ . }} or later</dd></div>{{ end }}
       <div><dt>Category</dt><dd>{{ range .GetTerms "categories" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a> {{ end }}</dd></div>
       {{ with site.GetPage (printf "/legal/%s-privacy" $name) }}<div><dt>Privacy</dt><dd><a href="{{ .RelPermalink }}">Privacy policy</a></dd></div>{{ end }}
-      <div><dt>Help</dt><dd>{{ with site.GetPage (printf "/legal/%s-support" $name) }}<a href="{{ .RelPermalink }}">Support</a>{{ else }}<a href="mailto:{{ site.Params.email }}?subject={{ .Title }}">Email support</a>{{ end }}</dd></div>
+      {{ with site.GetPage (printf "/legal/%s-support" $name) }}<div><dt>Help</dt><dd><a href="{{ .RelPermalink }}">Support</a></dd></div>{{ end }}
     </dl>
   </div>
 </article>
